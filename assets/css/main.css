@@ -133,6 +133,8 @@ a:hover { text-decoration-thickness: 2px; }
 .cabecalho h1 { font-size: clamp(3rem, 8vw, 5.5rem); line-height: .92; }
 .texto-foto { display: grid; grid-template-columns: minmax(0, 38em) minmax(0, 360px); justify-content: space-between; gap: 3rem; align-items: start; padding-block: clamp(3rem, 7vw, 5rem); }
 .texto > * + * { margin-top: 1.25rem; }
+.texto ul { padding-left: 1.25rem; list-style: disc; }
+.texto li + li { margin-top: .5rem; }
 .texto h2 { margin: 3rem 0 0; font-size: 2.25rem; }
 .palestras { margin-bottom: 4rem; }
 .palestras:last-child { margin-bottom: 0; }
