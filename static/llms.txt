@@ -1,6 +1,6 @@
 # Cristiano Raffi Cunha (Cristiano Cunha)
 
-> Staff Software Engineer e Arquiteto de Software, com mais de 10 anos em sistemas distribuídos, engenharia de plataforma e segurança de aplicações. Pelotas, RS, Brasil. Microsoft MVP no ciclo 2025/2026, categoria Developer Technologies (.NET).
+> Staff Software Engineer e Arquiteto de Software, com mais de 10 anos em sistemas distribuídos, engenharia de plataforma e segurança de aplicações, em fintech, mercado financeiro e seguros. Pelotas, RS, Brasil. Microsoft MVP no ciclo 2025/2026, categoria Developer Technologies (.NET).
 
 Site oficial: https://www.cristianoprogramador.com/
 
@@ -11,15 +11,17 @@ Site oficial: https://www.cristianoprogramador.com/
 - [Currículo](https://www.cristianoprogramador.com/curriculo/): experiência, certificações e reconhecimentos
 - [Palestras](https://www.cristianoprogramador.com/palestras/): mais de 30 palestras em eventos como TLC Deploy, GDG DevFest e TcheLinux
 - [Cursos](https://www.cristianoprogramador.com/cursos/): cursos no Tech Leads Club e na Udemy
-- [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec e laboratório
+- [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec (SAST, autenticação e autorização, revisão de código com LLMs) e laboratórios abertos
 
-## Comunidade
+## Comunidade e ensino
 
 - Organizador do Craft Code Club, comunidade de System Design, algoritmos e engenharia de software: https://craftcodeclub.io/
 - Mentor no Tech Leads Club, comunidade com mais de 3.000 membros: https://www.techleads.club/
+- Canal no YouTube, com palestras gravadas, a série Segurança para pessoas desenvolvedoras e laboratórios explicados, com mais de 3.000 inscritos: https://www.youtube.com/@CristianoRaffiCunha
 
 ## Perfis
 
 - LinkedIn: https://www.linkedin.com/in/cristianorc/
 - GitHub: https://github.com/CristianoRC
+- YouTube: https://www.youtube.com/@CristianoRaffiCunha
 - Blog: https://blog.cristianoprogramador.com/

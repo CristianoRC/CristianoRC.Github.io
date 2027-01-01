@@ -2,7 +2,7 @@
 title: Sobre Cristiano Cunha
 seoTitle: Sobre Cristiano Raffi Cunha | Staff Software Engineer
 description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos para produtos financeiros e plataformas."
-lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que aguentam crescer e ajudo times a tomar decisões de arquitetura que não viram gargalo depois.
+lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que aguentam crescer, a plataforma que os sustenta e ajudo times a tomar decisões de arquitetura que não viram gargalo depois.
 lastmod: 2027-01-01
 ---
 
@@ -26,8 +26,8 @@ Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o p
 
 ## Ensinar faz parte do trabalho
 
-Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
+Gosto de dar aula, e isso se mistura com o papel de Staff: explicar bem uma decisão de arquitetura é o que faz um padrão ser adotado por vários times em vez de ficar no documento.
 
-Explicar bem uma decisão de arquitetura é o que faz um padrão ser adotado por vários times.
+Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Gravo vídeos no [meu canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha), com palestras, a série Segurança para pessoas desenvolvedoras e laboratórios explicados. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
 
-[Veja as palestras](/palestras/) ou [conheça os cursos](/cursos/)
+[Veja as palestras](/palestras/), [o canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha) ou [conheça os cursos](/cursos/)

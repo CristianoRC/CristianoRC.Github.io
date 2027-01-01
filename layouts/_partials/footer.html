@@ -24,7 +24,7 @@
     </nav>
     <nav aria-label="Comunidade">
       <h2>Comunidade</h2>
-      <ul>{{ range hugo.Data.comunidades }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a><span>{{ .papel }}</span></li>{{ end }}</ul>
+      <ul>{{ range where hugo.Data.comunidades "canal" "!=" true }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a><span>{{ .papel }}</span></li>{{ end }}</ul>
     </nav>
     <nav aria-label="Perfis">
       <h2>Perfis</h2>

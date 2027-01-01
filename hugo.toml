@@ -17,7 +17,7 @@ enableRobotsTXT = true
   [params.links]
     linkedin = 'https://www.linkedin.com/in/cristianorc/'
     github = 'https://github.com/CristianoRC'
-    youtube = 'https://www.youtube.com/c/CristianoRaffiCunha'
+    youtube = 'https://www.youtube.com/@CristianoRaffiCunha'
     slideshare = 'https://www.slideshare.net/CristianoRaffiCunha'
     blog = 'https://blog.cristianoprogramador.com/'
 
@@ -31,19 +31,19 @@ enableRobotsTXT = true
 [[menus.main]]
   name = 'Segurança'
   pageRef = '/seguranca'
-  weight = 4
+  weight = 3
 [[menus.main]]
   name = 'Palestras'
   pageRef = '/palestras'
-  weight = 2
+  weight = 4
 [[menus.main]]
   name = 'Cursos'
   pageRef = '/cursos'
-  weight = 3
+  weight = 5
 [[menus.main]]
   name = 'Currículo'
   pageRef = '/curriculo'
-  weight = 5
+  weight = 2
 [[menus.main]]
   name = 'Blog'
   url = 'https://blog.cristianoprogramador.com/'
