@@ -2,6 +2,6 @@
 {{ partial "titulo.html" . }}
 <div class="largura texto-foto">
   <div class="texto">{{ .Content }}</div>
-  <img src="/img/cristiano-cunha.webp" srcset="/img/cristiano-cunha-480.webp 480w, /img/cristiano-cunha.webp 800w" sizes="(max-width: 820px) 100vw, 360px" width="800" height="767" alt="Cristiano Raffi Cunha em uma palestra">
+  {{ partial "foto.html" (dict "nome" "cristiano-cunha-gdg-devfest-pelotas" "larguras" (slice 640 1120) "w" 1120 "h" 1680 "sizes" "(max-width: 820px) 100vw, 360px" "prioridade" true "alt" "Cristiano Raffi Cunha palestrando no GDG DevFest, em Pelotas") }}
 </div>
 {{ end }}

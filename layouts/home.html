@@ -11,16 +11,16 @@
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
       </p>
     </div>
-    <img class="retrato" src="/img/cristiano-cunha.webp" srcset="/img/cristiano-cunha-480.webp 480w, /img/cristiano-cunha.webp 800w, /img/cristiano-cunha-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 48vw" width="800" height="767" alt="Cristiano Raffi Cunha falando ao microfone durante uma palestra" fetchpriority="high">
+    {{ partial "foto.html" (dict "nome" "cristiano-cunha-palestrando" "larguras" (slice 640 1000 1600) "w" 1600 "h" 1534 "sizes" "(max-width: 820px) 100vw, 52vw" "class" "retrato" "prioridade" true "alt" "Cristiano Raffi Cunha falando ao microfone durante uma palestra") }}
   </div>
 </section>
 
 <section class="provas" aria-label="Destaques">
   <dl class="largura">
-    <div><dt>Prêmio</dt><dd>Microsoft MVP</dd></div>
-    <div><dt>Certificações Microsoft</dt><dd>Segurança e Azure</dd></div>
+    <div><dt>Anos com software</dt><dd>+10</dd></div>
     <div><dt>Palestras</dt><dd>+30</dd></div>
     <div><dt>Alunos nos cursos</dt><dd>+2.000</dd></div>
+    <div><dt>Certificações Microsoft</dt><dd>Segurança e Azure</dd></div>
   </dl>
 </section>
 
@@ -85,6 +85,17 @@
     <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
     </div>
     {{ partial "laboratorio.html" (first 6 hugo.Data.laboratorio) }}
+  </div>
+</section>
+
+<section class="palco">
+  {{ partial "foto.html" (dict "nome" "cristiano-cunha-tlc-publico" "larguras" (slice 800 1400 2200) "w" 2200 "h" 1433 "sizes" "100vw" "alt" "Público assistindo à palestra de Cristiano Cunha no TLC Deploy, em Porto Alegre") }}
+  <div class="palco-texto">
+    <div class="largura">
+      <h2>No palco</h2>
+      <p>Segurança, C4 Model, sistemas distribuídos e testes, em eventos como TLC Deploy, GDG DevFest e TcheLinux.</p>
+      <p><a class="botao vazado" href="/palestras/">Ver palestras</a></p>
+    </div>
   </div>
 </section>
 

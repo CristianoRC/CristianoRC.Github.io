@@ -23,12 +23,12 @@
     <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br><a href="{{ site.Params.links.linkedin }}">linkedin.com/in/cristianorc</a><br>Pelotas, RS</p>
     <h2>Especialidades</h2>
     <p>Segurança de aplicações (AppSec), arquitetura de software, sistemas distribuídos, C4 Model, testes automatizados, Azure, Docker, Kubernetes, .NET e C#, bancos SQL e NoSQL.</p>
-    <h2>Prêmio</h2>
-    <p>Microsoft MVP (Most Valuable Professional), por contribuições à comunidade técnica.</p>
     <h2>Certificações</h2>
     <ul>{{ range hugo.Data.certificacoes }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}</ul>
     <h2>Cursos</h2>
     <ul>{{ range hugo.Data.formacao }}<li>{{ if .url }}<a href="{{ .url }}">{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }} – {{ .autor }}</li>{{ end }}</ul>
+    <h2>Reconhecimento</h2>
+    <p>Prêmio Microsoft MVP (Most Valuable Professional), por contribuições à comunidade técnica.</p>
   </aside>
 </div>
 {{ end }}

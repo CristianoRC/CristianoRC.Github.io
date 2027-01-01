@@ -20,7 +20,7 @@ Em 2023, entrei na Akad como Application Security Engineer. Trabalhei na impleme
 
 ## Ensinar faz parte do trabalho
 
-Fui instrutor na Trybe, criei cursos sobre Redis e arquitetura orientada a eventos e já dei mais de 30 palestras. Essas contribuições para a comunidade foram reconhecidas com o prêmio Microsoft MVP (Most Valuable Professional).
+Fui instrutor na Trybe, criei cursos sobre Redis e arquitetura orientada a eventos e já dei mais de 30 palestras.
 
 Explicar um ataque ou uma decisão de arquitetura de forma simples também é o que faz um padrão ser adotado por vários times.
 

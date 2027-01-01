@@ -1,0 +1,4 @@
+{{- /* dict: nome, larguras (crescente), w, h (proporção da maior), sizes, alt, class, prioridade */ -}}
+{{- $src := slice -}}
+{{- range .larguras }}{{ $src = $src | append (printf "/img/%s-%d.webp %dw" $.nome . .) }}{{ end -}}
+<img{{ with .class }} class="{{ . }}"{{ end }} src="/img/{{ .nome }}-{{ index .larguras 0 }}.webp" srcset="{{ delimit $src ", " }}" sizes="{{ .sizes }}" width="{{ .w }}" height="{{ .h }}" alt="{{ .alt }}" {{ if .prioridade }}fetchpriority="high"{{ else }}loading="lazy" decoding="async"{{ end }}>
