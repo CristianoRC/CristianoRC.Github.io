@@ -3,13 +3,15 @@
   papel: Organizador
   chamada: Comunidade que organizo
   texto: Comunidade de System Design, algoritmos e engenharia de software. Eventos, clube do livro e um roadmap aberto de estruturas de dados, feitos pela comunidade para a comunidade.
+  numeros:
+    - { valor: "+180", rotulo: encontros gravados }
   acao: Conhecer o Craft Code Club
   url: https://craftcodeclub.io/
 - id: tech-leads-club
   nome: Tech Leads Club
   papel: Mentor
   chamada: Comunidade onde sou mentor
-  texto: Comunidade de líderes técnicos e engenheiros. Faço mentoria de quem está crescendo na carreira e criei lá o curso Arquiteturas Event-Driven na Prática.
+  texto: Comunidade de líderes técnicos e engenheiros. Faço mentoria de quem está crescendo na carreira e criei do zero o curso Arquiteturas Event-Driven na Prática, do programa às aulas gravadas.
   numeros:
     - { valor: "+3.000", rotulo: membros }
   acao: Conhecer o Tech Leads Club

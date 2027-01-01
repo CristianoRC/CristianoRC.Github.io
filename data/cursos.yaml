@@ -1,7 +1,7 @@
 - id: curso-arquiteturas-event-driven
   nome: Arquiteturas Event-Driven na Prática
   onde: Tech Leads Club
-  chamada: Curso no Tech Leads Club
+  chamada: Curso autoral no Tech Leads Club
   texto: Os padrões e as decisões de sistemas orientados a eventos, do conceito à prática. Garantias de entrega, idempotência, Outbox, DLQ e os trade-offs que aparecem quando os eventos chegam em produção.
   numeros:
     - { valor: "+3.000", rotulo: membros na comunidade }
