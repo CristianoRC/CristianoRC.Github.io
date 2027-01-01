@@ -1,20 +1,14 @@
 ---
 title: Sobre Cristiano Cunha
 seoTitle: Sobre Cristiano Raffi Cunha | Staff Software Engineer
-description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS. Ajuda empresas a sair de arquiteturas frágeis e a construir sistemas resilientes, escaláveis e seguros."
-lead: Empresas perdem velocidade, acumulam risco e travam o crescimento por decisões de arquitetura frágeis. Eu ajudo a evitar esse cenário ou a sair dele.
+description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos para produtos financeiros e plataformas."
+lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que aguentam crescer e ajudo times a tomar decisões de arquitetura que não viram gargalo depois.
 lastmod: 2027-01-01
 ---
 
-Sou Cristiano Raffi Cunha, mais conhecido como Cristiano Cunha. Staff Software Engineer, com atuação em arquitetura de soluções e de software, construindo sistemas resilientes, escaláveis e seguros. Moro em Pelotas, no Rio Grande do Sul, e trabalho com software há mais de 10 anos.
+Sou Cristiano Raffi Cunha, mais conhecido como Cristiano Cunha. Moro em Pelotas, no Rio Grande do Sul, e trabalho com software há mais de 10 anos, a maior parte deles em sistemas distribuídos para produtos financeiros e plataformas.
 
-Hoje estou na Akad Seguros, no time de Engenharia de Plataforma. Atuo de forma transversal com times e lideranças técnicas em:
-
-- Direcionamentos estratégicos de tecnologia
-- Padrões arquiteturais e evolução de microsserviços
-- Mitigação de riscos técnicos e de segurança
-- Trade-offs entre negócio, engenharia e operação
-- IA e LLMs aplicados a processos de engenharia e segurança
+Hoje sou Staff Software Engineer na Akad Seguros, no time de Engenharia de Plataforma. Meu papel é transversal: defino padrões de arquitetura, ajudo lideranças técnicas a decidir a direção de tecnologia, avalio trade-offs entre negócio, engenharia e operação e reduzo riscos técnicos antes que custem caro. Também levo IA e LLMs para dentro do processo de engenharia, como na revisão de código e na análise de segurança.
 
 ## Do código à arquitetura
 
@@ -26,25 +20,14 @@ Na SellersFi, ajudei a desenhar e construir do zero os sistemas de transações 
 
 ## Segurança como parte da arquitetura
 
-Segurança faz parte de como eu penso arquitetura. Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o papel de Staff: levo práticas de Application Security para dentro do ciclo de desenvolvimento desde a concepção, não como camada extra, mas como parte da fundação.
+Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o papel de Staff. Para mim, segurança é um requisito de arquitetura, como escala e resiliência: entra no desenho, e não no final.
 
 [Veja como aplico segurança](/seguranca/)
 
-## Compartilhar conhecimento é parte do trabalho
+## Ensinar faz parte do trabalho
 
-Também sou mentor e criador de conteúdo sobre engenharia de software, arquitetura e segurança. Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
+Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
 
 Explicar bem uma decisão de arquitetura é o que faz um padrão ser adotado por vários times.
 
 [Veja as palestras](/palestras/) ou [conheça os cursos](/cursos/)
-
-## Me procure se
-
-- Sua arquitetura virou gargalo e cada sprint entrega menos
-- Falta direção técnica clara e os times decidem no escuro
-- Dívida técnica já está custando dinheiro
-- Segurança ainda é um "depois" no seu ciclo de desenvolvimento
-
-Estou sempre aberto a trocar ideias, conectar com outros profissionais e explorar oportunidades onde eu possa gerar impacto real.
-
-[Falar no LinkedIn](https://www.linkedin.com/in/cristianorc/)
