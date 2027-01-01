@@ -3,9 +3,6 @@
 - nome: Crypto-shredding
   texto: Esquecer um cliente (LGPD) apagando só a chave que cifra os dados dele, com envelope encryption. Sem varrer backups nem réplicas.
   repo: https://github.com/CristianoRC/crypto-shredding
-- nome: Banco de dados sem senha
-  texto: SQL Server e PostgreSQL autenticados com tokens do Entra ID em aplicações .NET. Nenhuma credencial de banco em variável de ambiente ou cofre.
-  repo: https://github.com/CristianoRC/azure-ad-database-auth-poc
 - nome: ReDoS
   texto: Uma expressão regular mal escrita que derruba o serviço, com teste de carga para provar e a correção ao lado.
   repo: https://github.com/CristianoRC/ReDos
@@ -18,6 +15,9 @@
   texto: O que cada servidor faz quando recebe o mesmo parâmetro mais de uma vez, e como isso vira bypass de validação.
   repo: https://github.com/CristianoRC/http-parameter-pollution
   video: https://www.youtube.com/watch?v=9Kca4Jp5Vbo
+- nome: Banco de dados sem senha
+  texto: SQL Server e PostgreSQL autenticados com tokens do Entra ID em aplicações .NET. Nenhuma credencial de banco em variável de ambiente ou cofre.
+  repo: https://github.com/CristianoRC/azure-ad-database-auth-poc
 - nome: XSS
   serie: true
   texto: Como um script injetado chega ao navegador da vítima e rouba um token guardado no localStorage.
