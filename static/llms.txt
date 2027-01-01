@@ -17,11 +17,11 @@ Site oficial: https://www.cristianoprogramador.com/
 
 - Organizador do Craft Code Club, comunidade de System Design, algoritmos e engenharia de software: https://craftcodeclub.io/
 - Mentor no Tech Leads Club, comunidade com mais de 3.000 membros: https://www.techleads.club/
-- Canal no YouTube, com palestras gravadas, a série Segurança para pessoas desenvolvedoras e laboratórios explicados, com mais de 3.000 inscritos: https://www.youtube.com/@CristianoRaffiCunha
+- Canal no YouTube, com palestras gravadas, a série Segurança para pessoas desenvolvedoras e laboratórios explicados, com mais de 3.000 inscritos: https://www.youtube.com/@CristianoCunha-Dev
 
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/cristianorc/
 - GitHub: https://github.com/CristianoRC
-- YouTube: https://www.youtube.com/@CristianoRaffiCunha
+- YouTube: https://www.youtube.com/@CristianoCunha-Dev
 - Blog: https://blog.cristianoprogramador.com/
