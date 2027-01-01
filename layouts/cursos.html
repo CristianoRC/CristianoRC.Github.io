@@ -9,8 +9,9 @@
 <section class="bloco alternado">
   <div class="largura">
     <h2>Para praticar</h2>
+    <p class="intro">Projetos abertos sobre arquitetura orientada a eventos, para ver acontecendo o que o curso explica.</p>
     <ul class="projetos lado">
-      {{ range hugo.Data.projetos }}
+      {{ range where hugo.Data.projetos "pratica" true }}
       <li><h3>{{ .nome }}</h3><p>{{ .texto }}</p><p><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }} aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p></li>
       {{ end }}
     </ul>
