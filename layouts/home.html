@@ -5,7 +5,7 @@
     <div class="hero-texto">
       <h1>Cristiano <span>Raffi Cunha</span></h1>
       <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
-      <p class="lead">Há mais de 10 anos desenho e construo sistemas resilientes, escaláveis e seguros. Hoje defino padrões de arquitetura e ajudo outros times a entregar melhor.</p>
+      <p class="lead">Desenho sistemas distribuídos e a plataforma que os sustenta. Defino os padrões de arquitetura, avalio trade-offs com as lideranças e trato segurança como requisito de desenho, não como etapa final.</p>
       <p class="botoes">
         <a class="botao" href="{{ $p.links.linkedin }}"{{ partial "externo.html" $p.links.linkedin | safeHTMLAttr }}>{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
@@ -21,7 +21,7 @@
     <div><dt>Anos com software</dt><dd>+10</dd></div>
     <div><dt>Palestras</dt><dd>+30</dd></div>
     <div><dt>Alunos nos cursos</dt><dd>+2.000</dd></div>
-    <div><dt>Certificações Microsoft</dt><dd>Azure e Segurança</dd></div>
+    <div><dt>Onde já construí</dt><dd>Fintech e seguros</dd></div>
   </dl>
 </section>
 
@@ -31,24 +31,24 @@
     <div class="frentes">
       <article>
         <h3>Arquitetura de software</h3>
-        <p>Sistemas distribuídos, microsserviços e eventos. Padrões arquiteturais claros, documentados com C4 Model para que todos entendam.</p>
-        <p><a href="/cursos/">O que eu ensino sobre isso</a></p>
+        <p>Sistemas distribuídos, microsserviços e eventos. Padrões arquiteturais que vários times conseguem adotar, documentados com C4 Model e registrados em decisões explícitas.</p>
+        <p><a href="#destaques">Onde isso virou resultado</a></p>
       </article>
       <article>
         <h3>Engenharia de plataforma</h3>
-        <p>Infraestrutura com AWS, Azure e Kubernetes, para que os times de produto passem mais tempo no negócio e menos em operação.</p>
+        <p>Golden path com Kubernetes, infraestrutura como código, observabilidade e FinOps, em AWS e Azure, para que os times de produto passem mais tempo no negócio e menos em operação.</p>
         <p><a href="/curriculo/">Onde já fiz isso</a></p>
       </article>
       <article>
         <h3>Segurança de aplicações</h3>
-        <p>Desenho seguro, autenticação e autorização, SAST e correção de falhas, da primeira linha de código até a produção.</p>
+        <p>Segurança desde a concepção: autenticação e autorização, SAST no pipeline e revisão de código com LLMs, da primeira linha de código até a produção.</p>
         <p><a href="/seguranca/">Como aplico segurança</a></p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="bloco alternado">
+<section class="bloco alternado" id="destaques">
   <div class="largura">
     <h2>Trabalhos em destaque</h2>
     <ol class="casos">
@@ -87,8 +87,8 @@
 
 <section class="bloco">
   <div class="largura">
-    <h2>Comunidade</h2>
-    <p class="intro">Organizo o Craft Code Club e sou mentor no Tech Leads Club. Esse trabalho com a comunidade foi reconhecido pela Microsoft com o MVP 2025/2026.</p>
+    <h2>Comunidade e ensino</h2>
+    <p class="intro">Ensinar faz parte do meu trabalho: é assim que um padrão de arquitetura deixa de ser documento e passa a ser adotado. Organizo o Craft Code Club, sou mentor no Tech Leads Club e gravo vídeos no YouTube. Esse trabalho com a comunidade foi reconhecido pela Microsoft com o MVP 2025/2026.</p>
     {{ partial "comunidades.html" . }}
     <p class="mais">Também criei cursos sobre arquitetura orientada a eventos e Redis. <a href="/cursos/">Conheça os cursos</a></p>
   </div>
@@ -99,7 +99,7 @@
   <div class="palco-texto">
     <div class="largura">
       <h2>No palco</h2>
-      <p>C4 Model, sistemas distribuídos, testes e segurança, em eventos como TLC Deploy, GDG DevFest e TcheLinux.</p>
+      <p>C4 Model, sistemas distribuídos e segurança, em eventos como TLC Deploy, GDG DevFest e TcheLinux. Boa parte está gravada no YouTube.</p>
       <p><a class="botao vazado" href="/palestras/">Ver palestras</a></p>
     </div>
   </div>
@@ -130,10 +130,10 @@
   <div class="largura dividido">
     <div>
     <h2>Segurança na prática</h2>
-    <p class="intro">Ataques e defesas que publiquei com código aberto, para qualquer pessoa desenvolvedora reproduzir e entender.</p>
+    <p class="intro">Falhas e defesas reproduzíveis, com código aberto. Do crypto-shredding para atender à LGPD ao banco de dados sem senha com tokens do Entra ID.</p>
     <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
     </div>
-    {{ partial "laboratorio.html" (first 4 hugo.Data.laboratorio) }}
+    {{ partial "laboratorio.html" (first 4 (where hugo.Data.laboratorio "serie" "!=" true)) }}
   </div>
 </section>
 {{ end }}
