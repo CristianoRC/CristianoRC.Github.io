@@ -4,7 +4,7 @@
   chamada: Curso no Tech Leads Club
   texto: Os fundamentos de EDA (Event-Driven Architecture) para construir arquiteturas escaláveis. Do conceito à prática, com os padrões e as decisões essenciais de sistemas orientados a eventos.
   numeros:
-    - { valor: Quase 3.000, rotulo: membros na comunidade }
+    - { valor: "+3.000", rotulo: membros na comunidade }
   url: https://www.techleads.club/c/blog/lancamento-arquiteturas-event-driven-na-pratica-aprenda-os-fundamentos-de-eda-para-construir-arquiteturas-escalaveis
 - id: curso-redis-cache
   nome: Redis e Estratégias de Cache Distribuído
