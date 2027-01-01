@@ -12,6 +12,6 @@ Hoje sou Staff Software Engineer na Akad Seguros, no time de Engenharia de Plata
 
 Comecei como desenvolvedor full stack e passei por liderança técnica, arquitetura orientada a eventos e segurança de aplicações. Segurança, para mim, é requisito de arquitetura como escala e resiliência: entra no desenho, não no final.
 
-Ensinar faz parte do trabalho. Organizo o [Craft Code Club](https://craftcodeclub.io/), sou mentor no [Tech Leads Club](https://www.techleads.club/) e gravo vídeos no [meu canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha). Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
+Ensinar faz parte do trabalho. Organizo o [Craft Code Club](https://craftcodeclub.io/), sou mentor no [Tech Leads Club](https://www.techleads.club/) e gravo vídeos no [meu canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha). Esse trabalho com a comunidade .NET rendeu o reconhecimento como [Microsoft MVP no ciclo 2025 a 2026](https://www.credly.com/earner/earned/share/fe74c096-31d4-468b-b7ea-9b976dc77a6c).
 
 Veja o [currículo completo](/curriculo/), [como aplico segurança](/seguranca/) e [palestras, vídeos e artigos](/conteudos/).

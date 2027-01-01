@@ -12,6 +12,7 @@ enableRobotsTXT = true
   clarity = 'iu8kskig8y'
   bing = 'CDC4BE55A84F0A50CEFE5AC4AF2D444E'
   imagem = 'img/cristiano-cunha-og.jpg'
+  mvpCredly = 'https://www.credly.com/earner/earned/share/fe74c096-31d4-468b-b7ea-9b976dc77a6c'
   curriculoPdf = 'https://drive.google.com/file/d/1KXzPA8JHrvb0z2QUeYPzcmISY37AXvZg/view'
 
   [params.links]
@@ -20,6 +21,7 @@ enableRobotsTXT = true
     youtube = 'https://www.youtube.com/@CristianoRaffiCunha'
     slideshare = 'https://www.slideshare.net/CristianoRaffiCunha'
     blog = 'https://blog.cristianoprogramador.com/'
+    medium = 'https://cristianorc.medium.com/'
 
 [sitemap]
   changefreq = 'monthly'
