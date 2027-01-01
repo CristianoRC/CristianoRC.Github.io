@@ -6,9 +6,9 @@
       <figure>{{ partial "foto.html" (dict "nome" "cristiano-cunha-c4-model-tlc" "larguras" (slice 640 1120) "w" 1120 "h" 746 "sizes" "(max-width: 820px) 100vw, 545px" "prioridade" true "alt" "Cristiano Cunha apresentando o C4 Model, com o slide Voltar para UML?") }}<figcaption>C4 Model no TLC Deploy, Porto Alegre</figcaption></figure>
       <figure>{{ partial "foto.html" (dict "nome" "cristiano-cunha-gdg-devfest" "larguras" (slice 640 1120) "w" 1120 "h" 747 "sizes" "(max-width: 820px) 100vw, 545px" "alt" "Cristiano Cunha palestrando no GDG DevFest") }}<figcaption>GDG DevFest, Pelotas</figcaption></figure>
     </div>
-    <h2>Palestras em destaque</h2>
+    <h2>Em destaque</h2>
     <ul class="palestras">{{ range where hugo.Data.palestras "destaque" true }}{{ partial "palestra.html" . }}{{ end }}</ul>
-    <h2>Outras palestras</h2>
+    <h2>Mais palestras, mesas redondas e séries</h2>
     <ul class="palestras">{{ range where hugo.Data.palestras "destaque" "!=" true }}{{ partial "palestra.html" . }}{{ end }}</ul>
   </div>
 </section>
