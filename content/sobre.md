@@ -1,7 +1,7 @@
 ---
 title: Sobre Cristiano Cunha
-seoTitle: Sobre Cristiano Raffi Cunha | Staff Software Engineer
-description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos e as plataformas que os sustentam."
+seoTitle: Sobre Cristiano Cunha | Staff Software Engineer
+description: "Quem é Cristiano Cunha (Cristiano Raffi Cunha): Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos e as plataformas que os sustentam."
 lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que aguentam crescer, a plataforma que os sustenta e ajudo times a tomar decisões de arquitetura que não viram gargalo depois.
 lastmod: 2027-01-01
 ---

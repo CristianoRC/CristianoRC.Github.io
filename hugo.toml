@@ -1,11 +1,12 @@
 baseURL = 'https://www.cristianoprogramador.com/'
 locale = 'pt-BR'
-title = 'Cristiano Raffi Cunha'
+title = 'Cristiano Cunha'
 disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
 
 [params]
-  nome = 'Cristiano Raffi Cunha'
+  nome = 'Cristiano Cunha'
+  nomeCompleto = 'Cristiano Raffi Cunha'
   nomeCurto = 'Cristiano Cunha'
   cargo = 'Staff Software Engineer & Arquiteto de Software'
   email = 'contato@cristianoprogramador.com'
