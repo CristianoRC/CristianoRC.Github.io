@@ -40,7 +40,7 @@
       periodo: Outubro 2021 - Abril 2023
       texto:
         - No time de plataforma de uma fintech, construí a base financeira sobre a qual os outros times plugavam seus produtos de conta digital e cartão corporativo pré-pago.
-        - Construí do zero o sistema de transações e extratos, núcleo financeiro consumido pelos produtos da empresa, com consistência e rastreabilidade das movimentações.
+        - Construí do zero o sistema de transações e extratos, core financeiro consumido pelos produtos da empresa, com consistência e rastreabilidade das movimentações.
         - Desenhei o ecossistema de microsserviços orientado a eventos, com contratos e eventos bem definidos, para que outros times lançassem produtos sem reimplementar regras financeiras.
       tecnologias: .NET, Azure Functions, Azure Service Bus, Microsserviços, Event-Driven Architecture
 - empresa: Trybe
