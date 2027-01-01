@@ -1,3 +1,11 @@
+# destaque: true aparece em "Palestras em destaque". Links: video, slides e codigo (opcionais).
+- id: palestra-outbox-pattern
+  nome: "Transactional Outbox Pattern na prática: nunca mais perca uma mensagem"
+  destaque: true
+  evento: Craft & Code Club
+  texto: Como não perder eventos entre o banco de dados e a mensageria. Outbox, idempotência e os trade-offs de cada escolha, mostrados em código.
+  video: https://www.youtube.com/watch?v=I-Cne71tuM0
+  codigo: https://github.com/CristianoRC/Outbox-Pattern
 - id: palestra-c4-model-comunicacao
   nome: "C4 Model: comunicação eficiente entre equipes multidisciplinares"
   destaque: true
@@ -9,28 +17,21 @@
   destaque: true
   texto: Série em vídeo com os ataques mais comuns em aplicações web, cada um reproduzido em código aberto, e a defesa que cabe a quem escreve o código.
   slides: https://www.slideshare.net/CristianoRaffiCunha/seguranca-para-desenvolvedores
-  video: https://www.youtube.com/playlist?list=PLS3hxWuvG4I33IF60RoUZcAm_oSWQxhnK
+  video: https://www.youtube.com/playlist?list=PLS3hxWuvG4I31DGm7-QAfQ1uo1_ZKxWq8
 - id: palestra-documentacao-c4-model
   nome: Documentação profissional com C4 Model
-  destaque: true
-  evento: GDG DevFest 2023
+  evento: GDG DevFest 2023 e live no Azure na Prática
   texto: Documentação da arquitetura de software com C4 Model e Diagram as Code, versionada junto do sistema que descreve.
   slides: https://www.slideshare.net/CristianoRaffiCunha/documentao-profissional-com-c4-model-gdg-dev-fest-2023
+  video: https://www.youtube.com/watch?v=X7UKXcS6OVI
+- id: palestra-arquitetura-de-solucoes
+  nome: "Mesa redonda: arquitetura de soluções"
+  evento: Coding Night
+  texto: Provas de conceito, ambientes de teste e como decidir arquitetura de soluções sem travar o time, numa conversa com outros arquitetos.
+  video: https://www.youtube.com/watch?v=KhCksbZ2jXs
 - id: palestra-boas-praticas
   nome: Boas práticas na programação, muito além do código
   evento: TcheLinux
   texto: O que pesa na carreira além da parte técnica, da comunicação à forma de tomar e registrar decisões.
   slides: https://www.slideshare.net/CristianoRaffiCunha/boas-praticas-muito-alm-de-linhas-de-cdigo
   video: https://youtu.be/i7t-F4i5ulI
-- id: palestra-sistemas-distribuidos
-  nome: Sistemas distribuídos
-  texto: Os conceitos e as ferramentas de sistemas distribuídos aplicados a sistemas web, e os problemas que aparecem quando um serviço vira vários.
-  slides: https://www.slideshare.net/CristianoRaffiCunha/systemas-distribudos
-- id: palestra-cultura-testes
-  nome: Cultura de testes
-  texto: O impacto de uma cultura de testes na equipe e na empresa, e os erros mais comuns ao implantá-la.
-  slides: https://www.slideshare.net/CristianoRaffiCunha/cultura-de-testes
-- id: palestra-bancos-nosql
-  nome: Bancos de dados NoSQL
-  texto: Modelos de dados e trade-offs entre Redis, MongoDB, Cassandra, Neo4j e outras soluções, e quando cada um faz sentido.
-  slides: https://www.slideshare.net/CristianoRaffiCunha/bancos-de-dados-nosql-253576216
