@@ -131,7 +131,10 @@ a:hover { text-decoration-thickness: 2px; }
 /* Páginas internas */
 .cabecalho { padding-block: clamp(3rem, 7vw, 5rem); }
 .cabecalho h1 { font-size: clamp(3rem, 8vw, 5.5rem); line-height: .92; }
-.texto-foto { display: grid; grid-template-columns: minmax(0, 38em) minmax(0, 360px); justify-content: space-between; gap: 3rem; align-items: start; padding-block: clamp(3rem, 7vw, 5rem); }
+.texto-foto { display: grid; grid-template-columns: minmax(0, 38em) minmax(0, 360px); grid-template-rows: auto 1fr; justify-content: space-between; gap: 1.5rem 3rem; align-items: start; padding-block: clamp(3rem, 7vw, 5rem); }
+.texto-foto .texto { grid-row: 1 / 3; }
+.texto-foto figure { margin: 0; grid-column: 2; }
+.texto-foto figcaption { margin-top: .6rem; font-size: .9rem; }
 .texto > * + * { margin-top: 1.25rem; }
 .texto ul { padding-left: 1.25rem; list-style: disc; }
 .texto li + li { margin-top: .5rem; }
@@ -209,14 +212,18 @@ a:hover { text-decoration-thickness: 2px; }
   .rodape-nome { grid-column: 1 / -1; }
   .rodape-grade nav:nth-of-type(2) { order: 3; grid-column: 1 / -1; }
   .rodape a { padding-block: .4rem; }
+  .texto-foto { grid-template-rows: none; }
+  .texto-foto .texto { grid-row: auto; }
+  .texto-foto figure { grid-column: auto; }
   .texto-foto img { aspect-ratio: 1; object-fit: cover; object-position: 50% 15%; }
+  .texto-foto .foto-2 img { aspect-ratio: 5 / 4; object-position: 50% 50%; }
   .dividido, .dividido .lab { grid-template-columns: minmax(0, 1fr); }
   .dividido > div { position: static; }
   .dividido .lab li:nth-child(n+4) { display: none; }
   .provas dl { grid-template-columns: 1fr 1fr; }
   .frentes, .duas, .lab, .projetos.lado, .texto-foto, .cv { grid-template-columns: minmax(0, 1fr); }
   .casos li, .palestras li { grid-template-columns: minmax(0, 1fr); }
-  .texto-foto img { order: -1; }
+  .texto-foto figure:first-of-type { order: -1; }
 }
 @media print {
   .topo, .contato, .rodape, .nao-imprimir, .pular { display: none; }
