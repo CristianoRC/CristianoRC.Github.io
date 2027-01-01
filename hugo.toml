@@ -31,15 +31,15 @@ enableRobotsTXT = true
 [[menus.main]]
   name = 'Segurança'
   pageRef = '/seguranca'
-  weight = 2
+  weight = 4
 [[menus.main]]
   name = 'Palestras'
   pageRef = '/palestras'
-  weight = 3
+  weight = 2
 [[menus.main]]
   name = 'Cursos'
   pageRef = '/cursos'
-  weight = 4
+  weight = 3
 [[menus.main]]
   name = 'Currículo'
   pageRef = '/curriculo'

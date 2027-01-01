@@ -5,7 +5,7 @@
     <div class="hero-texto">
       <h1>Cristiano <span>Raffi Cunha</span></h1>
       <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
-      <p class="lead">Há mais de 10 anos construo sistemas resilientes e escaláveis. Hoje faço isso com segurança no centro do desenho, em um time de Engenharia de Plataforma.</p>
+      <p class="lead">Há mais de 10 anos desenho e construo sistemas resilientes, escaláveis e seguros. Hoje defino padrões de arquitetura e ajudo outros times a entregar melhor.</p>
       <p class="botoes">
         <a class="botao" href="{{ $p.links.linkedin }}">{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
@@ -21,7 +21,7 @@
     <div><dt>Anos com software</dt><dd>+10</dd></div>
     <div><dt>Palestras</dt><dd>+30</dd></div>
     <div><dt>Alunos nos cursos</dt><dd>+2.000</dd></div>
-    <div><dt>Certificações Microsoft</dt><dd>Segurança e Azure</dd></div>
+    <div><dt>Certificações Microsoft</dt><dd>Azure e Segurança</dd></div>
   </dl>
 </section>
 
@@ -29,11 +29,6 @@
   <div class="largura">
     <h2>O que eu faço</h2>
     <div class="frentes">
-      <article>
-        <h3>Segurança de aplicações</h3>
-        <p>Desenho seguro, autenticação e autorização, SAST e correção de falhas, da primeira linha de código até a produção.</p>
-        <p><a href="/seguranca/">Meu trabalho com AppSec</a></p>
-      </article>
       <article>
         <h3>Arquitetura de software</h3>
         <p>Sistemas distribuídos, microsserviços e eventos. Padrões arquiteturais claros, documentados com C4 Model para que todos entendam.</p>
@@ -43,6 +38,11 @@
         <h3>Engenharia de plataforma</h3>
         <p>Infraestrutura com Azure e Kubernetes, para que os times de produto passem mais tempo no negócio e menos em operação.</p>
         <p><a href="/curriculo/">Onde já fiz isso</a></p>
+      </article>
+      <article>
+        <h3>Segurança de aplicações</h3>
+        <p>Desenho seguro, autenticação e autorização, SAST e correção de falhas, da primeira linha de código até a produção.</p>
+        <p><a href="/seguranca/">Como aplico segurança</a></p>
       </article>
     </div>
   </div>
@@ -55,8 +55,8 @@
       <li>
         <p class="onde">Akad Seguros</p>
         <div>
-          <h3>Revisão de código e segurança com LLMs</h3>
-          <p>Como Application Security Engineer, criei projetos que usam LLMs para automatizar revisões de pull requests e análises de segurança, ajudando a encontrar vulnerabilidades mais cedo.</p>
+          <h3>Padrões de arquitetura para vários times</h3>
+          <p>Como Staff Software Engineer, defino padrões arquiteturais, faço mentoria de engenheiros e ajudo os times a construir com qualidade, escala e segurança.</p>
         </div>
       </li>
       <li>
@@ -67,25 +67,14 @@
         </div>
       </li>
       <li>
-        <p class="onde">Vórtx</p>
+        <p class="onde">Akad Seguros</p>
         <div>
-          <h3>Autenticação e autorização no mercado financeiro</h3>
-          <p>Participei do desenho, da implementação e da manutenção dos serviços que controlam quem acessa o quê, além de assembleias e consultas formais.</p>
+          <h3>Revisão de código e segurança com LLMs</h3>
+          <p>Como Application Security Engineer, criei projetos que usam LLMs para automatizar revisões de pull requests e análises de segurança, ajudando a encontrar vulnerabilidades mais cedo.</p>
         </div>
       </li>
     </ol>
     <p class="mais"><a href="/curriculo/">Ver o currículo completo</a></p>
-  </div>
-</section>
-
-<section class="bloco escuro">
-  <div class="largura dividido">
-    <div>
-    <h2>Segurança que dá para testar</h2>
-    <p class="intro">Ataques e defesas que publiquei com código aberto, para qualquer pessoa desenvolvedora reproduzir e entender.</p>
-    <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
-    </div>
-    {{ partial "laboratorio.html" (first 6 hugo.Data.laboratorio) }}
   </div>
 </section>
 
@@ -102,7 +91,7 @@
   <div class="palco-texto">
     <div class="largura">
       <h2>No palco</h2>
-      <p>Segurança, C4 Model, sistemas distribuídos e testes, em eventos como TLC Deploy, GDG DevFest e TcheLinux.</p>
+      <p>C4 Model, sistemas distribuídos, testes e segurança, em eventos como TLC Deploy, GDG DevFest e TcheLinux.</p>
       <p><a class="botao vazado" href="/palestras/">Ver palestras</a></p>
     </div>
   </div>
@@ -124,9 +113,19 @@
     </div>
     <div>
       <h2>Artigos</h2>
-      {{ partial "artigos.html" hugo.Data.artigos }}
+      {{ partial "artigos.html" (where hugo.Data.artigos "home" true) }}
       <p class="mais"><a href="{{ $p.links.blog }}">Ler o blog</a></p>
     </div>
+  </div>
+</section>
+<section class="bloco escuro">
+  <div class="largura dividido">
+    <div>
+    <h2>Segurança na prática</h2>
+    <p class="intro">Ataques e defesas que publiquei com código aberto, para qualquer pessoa desenvolvedora reproduzir e entender.</p>
+    <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
+    </div>
+    {{ partial "laboratorio.html" (first 4 hugo.Data.laboratorio) }}
   </div>
 </section>
 {{ end }}

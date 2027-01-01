@@ -1,7 +1,20 @@
+- titulo: "Estatística para devs: como calcular e analisar percentis de tempo de resposta"
+  url: https://blog.cristianoprogramador.com/posts/fundamentos-arquitetura/3-percentil-latencia/
+  data: 2026-01-14
+  home: true
+- titulo: Otimizando documentação arquitetural com IA
+  url: https://blog.cristianoprogramador.com/posts/inteligencia-artifical/documentacao-arquitetural/
+  data: 2024-10-06
+  home: true
+- titulo: "Pensamento arquitetônico: fundamentos da arquitetura de software"
+  url: https://blog.cristianoprogramador.com/posts/fundamentos-arquitetura/2-pensamento-arquitetonico/
+  data: 2024-09-04
+  home: true
 - titulo: "Estratégia de backup de YubiKey: por que duas chaves, não uma"
   url: https://blog.cristianoprogramador.com/posts/seguranca/estrategia-backup-yubikey/
   data: 2026-08-12
   seguranca: true
+  home: true
 - titulo: Autenticando e assinando commits no GitHub com YubiKey no macOS, sem GPG
   url: https://blog.cristianoprogramador.com/posts/seguranca/yubikey-github-ssh-macos/
   data: 2026-08-04
@@ -10,9 +23,3 @@
   url: https://blog.cristianoprogramador.com/posts/dicas/sql-server-kerberos-dbeaver-macos/
   data: 2026-06-15
   seguranca: true
-- titulo: "Estatística para devs: como calcular e analisar percentis de tempo de resposta"
-  url: https://blog.cristianoprogramador.com/posts/fundamentos-arquitetura/3-percentil-latencia/
-  data: 2026-01-14
-- titulo: Otimizando documentação arquitetural com IA
-  url: https://blog.cristianoprogramador.com/posts/inteligencia-artifical/documentacao-arquitetural/
-  data: 2024-10-06

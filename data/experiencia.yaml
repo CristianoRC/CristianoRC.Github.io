@@ -4,9 +4,9 @@
     - cargo: Staff Software Engineer
       periodo: Junho 2025 - Atual
       texto:
-        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Trabalho com infraestrutura, com a frente de AppSec e para que os times de produto possam focar no negócio.
-        - Defino padrões arquiteturais, promovo segurança desde a concepção e faço mentoria de engenheiros.
-      tecnologias: Arquitetura de software, AppSec, Kubernetes, Azure, Microsserviços
+        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Defino padrões arquiteturais, promovo segurança desde a concepção e faço mentoria de engenheiros.
+        - Trabalho com infraestrutura e com a frente de segurança, para que os times de produto possam focar no negócio.
+      tecnologias: Arquitetura de software, Kubernetes, Azure, Microsserviços
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:

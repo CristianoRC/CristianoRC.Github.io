@@ -22,7 +22,7 @@
 <section class="bloco alternado">
   <div class="largura">
     <h2>Na prática</h2>
-    <p class="intro">Desde 2023 trabalho com AppSec na Akad Seguros, primeiro como Application Security Engineer e hoje como Staff Software Engineer em Engenharia de Plataforma. Antes disso, trabalhei com autenticação e autorização no mercado financeiro, na Vórtx.</p>
+    <p class="intro">Trabalhei como Application Security Engineer na Akad Seguros e levei essa experiência para o papel de Staff Software Engineer, onde segurança é um dos critérios de arquitetura. Antes disso, trabalhei com autenticação e autorização no mercado financeiro, na Vórtx.</p>
     <p class="mais"><a href="/curriculo/">Ver a experiência completa</a></p>
   </div>
 </section>
@@ -43,7 +43,7 @@
       <h2>Palestra e certificação</h2>
       <ul class="artigos">
         <li><a href="/palestras/#palestra-seguranca-desenvolvedores">Segurança para pessoas desenvolvedoras</a></li>
-        {{ with index hugo.Data.certificacoes 0 }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}
+        {{ range where hugo.Data.certificacoes "seguranca" true }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}
       </ul>
     </div>
   </div>
