@@ -1,0 +1,8 @@
+<li{{ with .id }} id="{{ . }}"{{ end }}>
+  <div>
+    <h3>{{ .nome }}</h3>
+    {{ with .evento }}<p class="onde">{{ . }}</p>{{ end }}
+    <p>{{ .texto }}</p>
+  </div>
+  <p class="acoes">{{ with .video }}<a href="{{ . }}"{{ partial "externo.html" . | safeHTMLAttr }} aria-label="Vídeo: {{ $.nome }}">Vídeo</a>{{ end }}{{ with .slides }}<a href="{{ . }}"{{ partial "externo.html" . | safeHTMLAttr }} aria-label="Slides: {{ $.nome }}">Slides</a>{{ end }}{{ with .codigo }}<a href="{{ . }}"{{ partial "externo.html" . | safeHTMLAttr }} aria-label="Código: {{ $.nome }}">Código</a>{{ end }}</p>
+</li>

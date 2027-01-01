@@ -1,0 +1,28 @@
+# Vídeos em destaque do canal. id é o identificador do YouTube; a capa vem de i.ytimg.com.
+- id: tEr5eg6GwK8
+  titulo: "SQL Server Ledger: protegendo o dinheiro contra alterações e fraudes"
+  tema: Segurança e dados
+- id: 9yB7DYq1PNs
+  titulo: Resolvendo race condition com distributed lock
+  tema: Arquitetura
+- id: ye7nj-2j3VE
+  titulo: Como escalar WebSocket horizontalmente
+  tema: Arquitetura
+- id: U0DyJx68oCY
+  titulo: O que são chaves de idempotência
+  tema: Arquitetura
+- id: XrlgPrFU6xw
+  titulo: Estratégias para criar e invalidar cache
+  tema: Arquitetura
+- id: dabIyPbOytQ
+  titulo: "ADR: Architecture Decision Record"
+  tema: Documentação
+- id: c3TsqAeklXs
+  titulo: Documentação arquitetural com IA
+  tema: Documentação
+- id: SF-BhZedgAI
+  titulo: "Vulnerabilidade no token JWT: None Algorithm"
+  tema: Segurança
+- id: aNYD4vYXDtE
+  titulo: "Como funciona OTP: HOTP e TOTP"
+  tema: Segurança

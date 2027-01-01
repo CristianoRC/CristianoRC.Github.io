@@ -1,0 +1,11 @@
+<div class="cursos">
+  {{ range hugo.Data.cursos }}
+  <article class="curso" id="{{ .id }}">
+    <p class="curso-onde">{{ .chamada }}</p>
+    <h3>{{ replace .nome "Event-Driven" "<span class=\"junto\">Event-Driven</span>" | safeHTML }}</h3>
+    <p>{{ .texto }}</p>
+    <dl>{{ range .numeros }}<div><dt>{{ .rotulo }}</dt><dd>{{ .valor }}</dd></div>{{ end }}</dl>
+    <p class="curso-acao"><a class="botao" href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }} aria-label="Acessar o curso {{ .nome }} ({{ .onde }})">{{ if .gratuito }}Fazer o curso grátis{{ else }}Conhecer o curso{{ end }}</a></p>
+  </article>
+  {{ end }}
+</div>

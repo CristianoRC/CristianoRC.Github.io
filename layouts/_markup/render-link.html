@@ -1,0 +1,2 @@
+{{- /* Links escritos em Markdown: externos abrem em outra aba. */ -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ partial "externo.html" .Destination | safeHTMLAttr }}>{{ .Text }}</a>

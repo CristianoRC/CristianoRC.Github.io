@@ -1,0 +1,66 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<section class="provas" aria-label="Destaques de segurança">
+  <dl class="largura">
+    <div><dt>Laboratórios abertos</dt><dd>{{ len hugo.Data.laboratorio }}</dd></div>
+    <div><dt>Ataques reproduzidos em vídeo</dt><dd>{{ len (where hugo.Data.laboratorio "video" "!=" nil) }}</dd></div>
+    <div><dt>Do desenho ao ataque</dt><dd>Threat modeling e pentest</dd></div>
+    <div><dt>Certificação</dt><dd>API Security Analyst</dd></div>
+  </dl>
+</section>
+<section class="bloco">
+  <div class="largura">
+    <h2>Como eu trabalho</h2>
+    <div class="frentes">
+      <article>
+        <h3>No desenho</h3>
+        <p>Threat modeling, autenticação, autorização e proteção de dados entram na arquitetura antes do código, como critérios de desenho ao lado de escala e resiliência. Crypto-shredding e banco de dados sem senha nasceram assim.</p>
+      </article>
+      <article>
+        <h3>No código</h3>
+        <p>SAST e DAST na esteira de CI/CD e revisão de pull requests com LLMs: a falha aparece no PR, não no pentest. A remediação é conduzida junto ao time, não jogada por cima do muro.</p>
+      </article>
+      <article>
+        <h3>Nas pessoas</h3>
+        <p>Guidelines, mentoria, palestras e laboratórios com o ataque reproduzido em código. Faço pentest em aplicações de outras empresas e parceiros, e trago o que aparece lá para quem desenvolve: quem entende o ataque escreve uma defesa melhor.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="bloco alternado">
+  <div class="largura">
+    <h2>Na prática</h2>
+    <p class="intro">Segurança me acompanha desde o começo da carreira e virou preocupação central quando passei a construir sistemas para fintechs e corretoras, onde uma falha custa dinheiro e confiança: o Tesouro Direto no portal de uma corretora, na Usabit, e o core de transações e extratos de uma conta digital, na SellersFi. Na Vórtx, desenhei serviços de plataforma com exigências regulatórias: a autenticação e autorização que os outros produtos usavam como base e a votação de assembleias por WhatsApp, com autenticação do investidor e trilha de auditoria dos votos.</p>
+    <p class="intro">Na Akad Seguros fui Application Security Engineer e construí a cultura de AppSec da engenharia. Levei essa bagagem para o papel de Staff Software Engineer, onde segurança é um dos critérios de arquitetura.</p>
+    <ul class="artigos">
+      <li>Cultura de AppSec na engenharia: guidelines e apoio próximo aos times, para segurança virar prática contínua em vez de etapa final de validação.</li>
+      <li>SAST e controles automatizados no pipeline, com remediação conduzida junto aos times.</li>
+      <li>Revisão de pull requests e análise de segurança com LLMs, ampliando cobertura sem criar gargalo na entrega.</li>
+      <li>Threat modeling no desenho de novas soluções, projetos de autenticação e autorização, arquiteturas seguras e estratégia de segurança em cloud.</li>
+      <li>Pentest em aplicações de outras empresas e parceiros: encontrar a falha do jeito que um atacante encontraria e devolver a correção.</li>
+      {{ range where hugo.Data.certificacoes "seguranca" true }}<li>Certificação <a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>.</li>{{ end }}
+    </ul>
+    <p class="mais"><a href="/curriculo/">Ver a experiência completa</a></p>
+  </div>
+</section>
+<section class="bloco escuro">
+  <div class="largura">
+    <h2>Laboratórios abertos</h2>
+    <p class="intro">Código para reproduzir cada falha ou técnica, com a correção ao lado e vídeo explicando quando há um.</p>
+    {{ partial "laboratorio.html" (where hugo.Data.laboratorio "serie" "!=" true) }}
+  </div>
+</section>
+<section class="bloco alternado">
+  <div class="largura">
+    <h2>Segurança para pessoas desenvolvedoras</h2>
+    <p class="intro">Série em vídeo e palestra com os ataques clássicos de aplicações web, cada um reproduzido em código aberto, para o time inteiro entender o que está defendendo. <a href="https://www.youtube.com/playlist?list=PLS3hxWuvG4I31DGm7-QAfQ1uo1_ZKxWq8" target="_blank" rel="noopener">Ver a playlist no YouTube</a> ou <a href="/conteudos/#palestra-seguranca-desenvolvedores">os slides</a>.</p>
+    {{ partial "laboratorio.html" (where hugo.Data.laboratorio "serie" true) }}
+  </div>
+</section>
+<section class="bloco">
+  <div class="largura">
+    <h2>Artigos</h2>
+    {{ partial "artigos.html" (where hugo.Data.artigos "seguranca" true) }}
+  </div>
+</section>
+{{ end }}

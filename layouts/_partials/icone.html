@@ -1,0 +1,2 @@
+{{- /* Ícones Font Awesome Free (CC BY 4.0) */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}{{ .Content | replaceRE "<svg " "<svg class=\"icone\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" " | safeHTML }}{{- end -}}

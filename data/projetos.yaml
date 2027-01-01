@@ -1,0 +1,14 @@
+- nome: EDA Simulator
+  texto: Simulador no navegador que mostra garantias de entrega, idempotência, DLQ, Outbox e Inbox acontecendo, com falhas que você mesmo injeta.
+  url: https://eda.cristianoprogramador.com/
+  acao: Abrir o simulador
+  pratica: true
+- nome: DeadSharp
+  texto: Ferramenta de linha de comando que encontra código morto em projetos C#. Publicada no NuGet.
+  url: https://github.com/CristianoRC/DeadSharp
+  acao: Ver no GitHub
+- nome: Outbox Pattern
+  texto: Documentação com exemplos práticos de como não perder eventos entre o banco de dados e a mensageria.
+  url: https://github.com/CristianoRC/Outbox-Pattern
+  acao: Ver no GitHub
+  pratica: true

@@ -1,0 +1,50 @@
+baseURL = 'https://www.cristianoprogramador.com/'
+locale = 'pt-BR'
+title = 'Cristiano Raffi Cunha'
+disableKinds = ['taxonomy', 'term', 'rss']
+enableRobotsTXT = true
+
+[params]
+  nome = 'Cristiano Raffi Cunha'
+  nomeCurto = 'Cristiano Cunha'
+  cargo = 'Staff Software Engineer & Arquiteto de Software'
+  email = 'contato@cristianoprogramador.com'
+  clarity = 'iu8kskig8y'
+  bing = 'CDC4BE55A84F0A50CEFE5AC4AF2D444E'
+  imagem = 'img/cristiano-cunha-og.jpg'
+  curriculoPdf = 'https://drive.google.com/file/d/1KXzPA8JHrvb0z2QUeYPzcmISY37AXvZg/view'
+
+  [params.links]
+    linkedin = 'https://www.linkedin.com/in/cristianorc/'
+    github = 'https://github.com/CristianoRC'
+    youtube = 'https://www.youtube.com/@CristianoRaffiCunha'
+    slideshare = 'https://www.slideshare.net/CristianoRaffiCunha'
+    blog = 'https://blog.cristianoprogramador.com/'
+
+[sitemap]
+  changefreq = 'monthly'
+
+[[menus.main]]
+  name = 'Início'
+  pageRef = '/'
+  weight = 1
+[[menus.main]]
+  name = 'Sobre'
+  pageRef = '/sobre'
+  weight = 2
+[[menus.main]]
+  name = 'Segurança'
+  pageRef = '/seguranca'
+  weight = 4
+[[menus.main]]
+  name = 'Conteúdos'
+  pageRef = '/conteudos'
+  weight = 5
+[[menus.main]]
+  name = 'Cursos'
+  pageRef = '/cursos'
+  weight = 6
+[[menus.main]]
+  name = 'Currículo'
+  pageRef = '/curriculo'
+  weight = 3

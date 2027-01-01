@@ -1,0 +1,30 @@
+- id: craft-code-club
+  nome: Craft Code Club
+  papel: Organizador
+  chamada: Comunidade que organizo
+  texto: Comunidade de System Design, algoritmos e engenharia de software. Eventos, clube do livro e um roadmap aberto de estruturas de dados, feitos pela comunidade para a comunidade.
+  numeros:
+    - { valor: "+180", rotulo: encontros gravados }
+  acao: Conhecer o Craft Code Club
+  url: https://craftcodeclub.io/
+- id: tech-leads-club
+  nome: Tech Leads Club
+  papel: Mentor
+  chamada: Comunidade onde sou mentor
+  texto: Comunidade de líderes técnicos e engenheiros. Faço mentoria de quem está crescendo na carreira e criei do zero o curso Arquiteturas Event-Driven na Prática, do programa às aulas gravadas.
+  numeros:
+    - { valor: "+3.000", rotulo: membros }
+  acao: Conhecer o Tech Leads Club
+  url: https://www.techleads.club/
+# canal: true fica fora do rodapé e do Schema.org (não é uma organização).
+- id: youtube
+  canal: true
+  nome: Canal no YouTube
+  papel: Vídeos
+  chamada: Onde eu dou aula
+  texto: Palestras gravadas, a série Segurança para pessoas desenvolvedoras e os laboratórios explicados em vídeo. Arquitetura e segurança do jeito que eu explicaria para o meu time.
+  numeros:
+    - { valor: "+3.000", rotulo: inscritos }
+    - { valor: "53", rotulo: vídeos }
+  acao: Ver o canal
+  url: https://www.youtube.com/@CristianoRaffiCunha

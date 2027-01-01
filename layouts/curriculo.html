@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<div class="largura cv">
+  <section>
+    <h2>Experiência</h2>
+    {{ range hugo.Data.experiencia }}
+    <article class="empresa">
+      <h3>{{ .empresa }}</h3>
+      {{ range .cargos }}
+      <div class="posicao">
+        <h4>{{ .cargo }}</h4>
+        <p class="periodo">{{ .periodo }}</p>
+        {{ range .texto }}<p>{{ . }}</p>{{ end }}
+        <p class="tec">{{ .tecnologias }}</p>
+      </div>
+      {{ end }}
+    </article>
+    {{ end }}
+  </section>
+  <aside>
+    <p class="nao-imprimir"><a class="botao" href="{{ site.Params.curriculoPdf }}"{{ partial "externo.html" site.Params.curriculoPdf | safeHTMLAttr }}>Baixar em PDF</a></p>
+    <h2>Contato</h2>
+    <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br><a href="{{ site.Params.links.linkedin }}"{{ partial "externo.html" site.Params.links.linkedin | safeHTMLAttr }}>linkedin.com/in/cristianorc</a><br>Pelotas, RS</p>
+    <h2>Especialidades</h2>
+    <p>Arquitetura de software, sistemas distribuídos, microsserviços, Event-Driven Architecture, C4 Model e ADRs, engenharia de plataforma (golden path, observabilidade, FinOps), segurança de aplicações (threat modeling, pentest e DevSecOps), AWS e Azure, Kubernetes e Terraform, .NET e C#, mensageria, Redis e bancos SQL e NoSQL, IA e LLMs aplicados à engenharia.</p>
+    <h2>Certificações</h2>
+    <ul>{{ range hugo.Data.certificacoes }}<li>{{ if .url }}<a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }}</li>{{ end }}</ul>
+    <h2>Reconhecimento</h2>
+    <p>Microsoft MVP, ciclo 2025 a 2026, na categoria Developer Technologies (.NET). Reconhecimento concedido pela Microsoft por contribuições técnicas e compartilhamento de conhecimento com a comunidade.</p>
+  </aside>
+</div>
+{{ end }}

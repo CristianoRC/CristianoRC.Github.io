@@ -1,0 +1,130 @@
+{{ define "main" }}
+{{- $p := site.Params -}}
+<section class="hero">
+  <div class="largura hero-grade">
+    <div class="hero-texto">
+      <h1>Cristiano <span>Raffi Cunha</span></h1>
+      <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
+      <p class="lead">Há mais de 10 anos desenho sistemas distribuídos e a plataforma que os sustenta. Defino os padrões de arquitetura que vários times adotam, avalio trade-offs com as lideranças e trato segurança como requisito de desenho, não como etapa final. Uso IA no ciclo inteiro de desenvolvimento, com a disciplina de engenharia que qualquer código exige. Apaixonado por arquitetura de software, educação e o mundo open source.</p>
+      <p class="botoes">
+        <a class="botao" href="{{ $p.links.linkedin }}"{{ partial "externo.html" $p.links.linkedin | safeHTMLAttr }}>{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
+        <a class="botao vazado" href="/curriculo/">Ver currículo</a>
+      </p>
+      {{ partial "redes.html" . }}
+    </div>
+    {{ partial "foto.html" (dict "nome" "cristiano-cunha-palestrando" "larguras" (slice 640 1000 1600) "w" 1600 "h" 1534 "sizes" "(max-width: 820px) 100vw, 52vw" "class" "retrato" "prioridade" true "alt" "Cristiano Raffi Cunha falando ao microfone durante uma palestra") }}
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="largura">
+    <h2>O que eu faço</h2>
+    <div class="frentes">
+      <article>
+        <h3>Arquitetura de software</h3>
+        <p>Sistemas distribuídos, microsserviços e arquitetura orientada a eventos, desenhados para resiliência, escala e segurança desde o início. Cada decisão vem com o trade-off explícito e com um padrão que vários times conseguem adotar.</p>
+        <p><a href="#destaques">Onde isso virou resultado</a></p>
+      </article>
+      <article>
+        <h3>Engenharia de plataforma</h3>
+        <p>Golden path com Kubernetes, infraestrutura como código, observabilidade e FinOps, em AWS e Azure, para que os times de produto passem mais tempo no negócio e menos em operação.</p>
+        <p><a href="/curriculo/">Onde já fiz isso</a></p>
+      </article>
+      <article>
+        <h3>Segurança de aplicações</h3>
+        <p>Levo segurança para dentro da arquitetura e do pipeline: threat modeling, SAST e revisão de pull requests com LLMs, para que o caminho seguro seja o mais fácil para quem desenvolve. Também faço pentest e mantenho laboratórios abertos com falhas reproduzidas em código.</p>
+        <p><a href="/seguranca/">Como aplico segurança</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bloco alternado" id="destaques">
+  <div class="largura">
+    <h2>Trabalhos em destaque</h2>
+    <ol class="casos">
+      <li>
+        <p class="onde">Akad Seguros</p>
+        <div>
+          <h3>Um serviço novo em produção em minutos, não em dias</h3>
+          <p>Padronizei a base da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD: um caminho pronto para criar um projeto e colocar suas APIs em produção com segurança. É a plataforma que sustenta os novos produtos da empresa, com observabilidade e FinOps para a liderança decidir com dado.</p>
+        </div>
+      </li>
+      <li>
+        <p class="onde">Akad Seguros</p>
+        <div>
+          <h3>Segurança dentro do ciclo, com LLMs revisando cada pull request</h3>
+          <p>Construí a cultura de AppSec na engenharia: SAST e controles automatizados no pipeline, guidelines e apoio próximo aos times. Criei soluções com LLMs que revisam pull requests e fazem análise de segurança, encontrando falhas mais cedo sem criar gargalo na entrega.</p>
+        </div>
+      </li>
+      <li>
+        <p class="onde">SellersFi</p>
+        <div>
+          <h3>O core transacional de uma plataforma, construído do zero</h3>
+          <p>Desenhei e construí o sistema de transações e extratos de uma conta digital como um ecossistema de microsserviços orientado a eventos. Com contratos claros, os outros times lançavam produtos em cima dessa base sem reimplementar as regras do core.</p>
+        </div>
+      </li>
+      <li>
+        <p class="onde">Usabit</p>
+        <div>
+          <h3>Liderança técnica de um produto de investimentos novo, do negócio à integração</h3>
+          <p>Liderei tecnicamente, da análise do negócio à arquitetura, a implementação do Tesouro Direto no portal de investimentos de uma corretora cliente: entender as regras do produto, desenhar a integração com a plataforma que já existia e entregar sem parar o que já estava no ar.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="mais"><a href="/curriculo/">Ver o currículo completo</a></p>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="largura">
+    <h2>Comunidade e ensino</h2>
+    <p class="intro">Ensinar faz parte do meu trabalho. Organizo o Craft Code Club, sou mentor no Tech Leads Club e gravo vídeos no YouTube. Esse trabalho com a comunidade foi reconhecido pela Microsoft com o MVP 2025/2026.</p>
+    {{ partial "comunidades.html" . }}
+    <p class="mais">Também criei cursos sobre arquitetura orientada a eventos e Redis. <a href="/cursos/">Conheça os cursos</a></p>
+  </div>
+</section>
+
+<section class="palco">
+  {{ partial "foto.html" (dict "nome" "cristiano-cunha-tlc-publico" "larguras" (slice 800 1400 2200) "w" 2200 "h" 1433 "sizes" "100vw" "alt" "Público assistindo à palestra de Cristiano Cunha no TLC Deploy, em Porto Alegre") }}
+  <div class="palco-texto">
+    <div class="largura">
+      <h2>No palco</h2>
+      <p>C4 Model, sistemas distribuídos e segurança, em eventos como TLC Deploy, GDG DevFest e TcheLinux. Boa parte está gravada no YouTube.</p>
+      <p><a class="botao vazado" href="/conteudos/">Ver palestras e vídeos</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="largura duas">
+    <div>
+      <h2>Projetos abertos</h2>
+      <ul class="projetos">
+        {{ range hugo.Data.projetos }}
+        <li>
+          <h3>{{ .nome }}</h3>
+          <p>{{ .texto }}</p>
+          <p><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }} aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+    <div>
+      <h2>Artigos</h2>
+      {{ partial "artigos.html" (where hugo.Data.artigos "home" true) }}
+      <p class="mais"><a href="{{ $p.links.blog }}"{{ partial "externo.html" $p.links.blog | safeHTMLAttr }}>Ler o blog</a></p>
+    </div>
+  </div>
+</section>
+<section class="bloco escuro">
+  <div class="largura dividido">
+    <div>
+    <h2>Segurança na prática</h2>
+    <p class="intro">Falhas e defesas reproduzíveis, com código aberto. Do crypto-shredding para atender à LGPD à expressão regular que derruba um serviço.</p>
+    <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
+    </div>
+    {{ partial "laboratorio.html" (first 4 (where hugo.Data.laboratorio "serie" "!=" true)) }}
+  </div>
+</section>
+{{ end }}

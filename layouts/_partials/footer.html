@@ -1,0 +1,39 @@
+{{- $p := site.Params -}}
+<section class="contato" id="contato">
+  <div class="largura contato-grade">
+    <div>
+      <h2>Vamos conversar</h2>
+      <p>Procura um Staff Software Engineer ou Arquiteto de Software, ou quer me convidar para palestrar? Me chame.</p>
+    </div>
+    <div class="contato-acoes">
+      <a class="botao" href="{{ $p.links.linkedin }}"{{ partial "externo.html" $p.links.linkedin | safeHTMLAttr }}>{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
+      {{ partial "redes.html" . }}
+    </div>
+  </div>
+</section>
+<footer class="rodape">
+  <div class="largura rodape-grade">
+    <div class="rodape-nome">
+      <p class="marca">{{ partial "simbolo.html" . }}Cristiano Raffi Cunha</p>
+      <p>Staff Software Engineer &amp; Arquiteto de Software<br>Pelotas, RS</p>
+      <p><a href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
+    </div>
+    <nav aria-label="Páginas">
+      <h2>Site</h2>
+      <ul>{{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ partial "externo.html" .URL | safeHTMLAttr }}>{{ .Name }}</a></li>{{ end }}</ul>
+    </nav>
+    <nav aria-label="Comunidades">
+      <h2>Comunidades</h2>
+      <ul>{{ range where hugo.Data.comunidades "canal" "!=" true }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a><span>{{ .papel }}</span></li>{{ end }}</ul>
+    </nav>
+    <nav aria-label="Links">
+      <h2>Links</h2>
+      <ul>
+        <li><a href="{{ $p.links.linkedin }}"{{ partial "externo.html" (dict "url" $p.links.linkedin "rel" "me") | safeHTMLAttr }}>LinkedIn</a></li>
+        <li><a href="{{ $p.links.github }}"{{ partial "externo.html" (dict "url" $p.links.github "rel" "me") | safeHTMLAttr }}>GitHub</a></li>
+        <li><a href="{{ $p.links.youtube }}"{{ partial "externo.html" (dict "url" $p.links.youtube "rel" "me") | safeHTMLAttr }}>YouTube</a></li>
+        <li><a href="{{ $p.links.slideshare }}"{{ partial "externo.html" (dict "url" $p.links.slideshare "rel" "me") | safeHTMLAttr }}>SlideShare</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<div class="largura texto-foto">
+  <div class="texto">{{ .Content }}</div>
+  <figure>{{ partial "foto.html" (dict "nome" "cristiano-cunha-gdg-devfest-pelotas" "larguras" (slice 640 1120) "w" 1120 "h" 1680 "sizes" "(max-width: 820px) 100vw, 360px" "prioridade" true "alt" "Cristiano Raffi Cunha palestrando no GDG DevFest, em Pelotas") }}<figcaption>GDG DevFest, Pelotas</figcaption></figure>
+  <figure class="foto-2">{{ partial "foto.html" (dict "nome" "cristiano-cunha-codecon" "larguras" (slice 640 1120) "w" 1120 "h" 896 "sizes" "(max-width: 820px) 100vw, 360px" "alt" "Cristiano Raffi Cunha conversando com participantes na Codecon") }}<figcaption>Codecon</figcaption></figure>
+</div>
+{{ end }}

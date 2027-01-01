@@ -1,0 +1,18 @@
+- id: curso-arquiteturas-event-driven
+  nome: Arquiteturas Event-Driven na Prática
+  onde: Tech Leads Club
+  chamada: Curso autoral no Tech Leads Club
+  texto: Os padrões e as decisões de sistemas orientados a eventos, do conceito à prática. Garantias de entrega, idempotência, Outbox, DLQ e os trade-offs que aparecem quando os eventos chegam em produção.
+  numeros:
+    - { valor: "+3.000", rotulo: membros na comunidade }
+  url: https://www.techleads.club/c/blog/lancamento-arquiteturas-event-driven-na-pratica-aprenda-os-fundamentos-de-eda-para-construir-arquiteturas-escalaveis
+- id: curso-redis-cache
+  nome: Redis e Estratégias de Cache Distribuído
+  onde: Udemy
+  gratuito: true
+  chamada: Curso gratuito na Udemy
+  texto: Estratégias de cache distribuído com Redis, da modelagem dos dados aos padrões de invalidação, consistência e resiliência em sistemas de alto tráfego.
+  numeros:
+    - { valor: "+1.900", rotulo: alunos }
+    - { valor: "4,9 de 5", rotulo: avaliação média }
+  url: https://www.udemy.com/course/redis-estrategias-cache-distribuido/
