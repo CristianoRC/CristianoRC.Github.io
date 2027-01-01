@@ -1,7 +1,7 @@
 {{- $p := site.Params -}}
 {{- $titulo := .Params.seoTitle | default (printf "%s | %s" .Title $p.nomeCurto) -}}
 {{- if eq .Kind "404" }}{{ $titulo = printf "Página não encontrada | %s" $p.nomeCurto }}{{ end -}}
-{{- $desc := .Description | default "Site de Cristiano Raffi Cunha." -}}
+{{- $desc := .Description | default "Site de Cristiano Cunha." -}}
 {{- $img := $p.imagem | absURL -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
