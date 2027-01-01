@@ -45,6 +45,11 @@
   {{- $pagina = merge $pagina (dict "about" (dict "@id" $pid)) -}}
 {{- end -}}
 {{- $graph = $graph | append $pagina -}}
+{{- if eq .Path "/cursos" -}}
+  {{- range hugo.Data.cursos -}}
+    {{- $graph = $graph | append (dict "@type" "Course" "name" .nome "description" .texto "url" .url "inLanguage" "pt-BR" "author" (dict "@id" $pid) "provider" (dict "@type" "Organization" "name" .onde)) -}}
+  {{- end -}}
+{{- end -}}
 {{- if not .IsHome -}}
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" (slice
     (dict "@type" "ListItem" "position" 1 "name" $p.nomeCurto "item" $home)

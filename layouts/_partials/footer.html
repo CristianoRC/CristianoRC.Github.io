@@ -1,18 +1,39 @@
 {{- $p := site.Params -}}
-<footer class="rodape" id="contato">
-  <div class="largura rodape-grade">
+<section class="contato" id="contato">
+  <div class="largura contato-grade">
     <div>
       <h2>Vamos conversar</h2>
-      <p>Posições de Staff ou Arquiteto, segurança de aplicações ou um convite para palestrar: me escreva.</p>
-      <p><a class="email" href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
+      <p>Procura alguém para Staff ou Arquiteto com foco em segurança, ou quer me convidar para palestrar? Me chame.</p>
     </div>
-    <ul class="redes">
-      <li><a rel="me" href="{{ $p.links.linkedin }}">LinkedIn</a></li>
-      <li><a rel="me" href="{{ $p.links.github }}">GitHub</a></li>
-      <li><a rel="me" href="{{ $p.links.youtube }}">YouTube</a></li>
-      <li><a rel="me" href="{{ $p.links.slideshare }}">SlideShare</a></li>
-      <li><a rel="me" href="{{ $p.links.blog }}">Blog</a></li>
-    </ul>
+    <div class="contato-acoes">
+      <a class="botao" href="{{ $p.links.linkedin }}">{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
+      {{ partial "redes.html" . }}
+    </div>
   </div>
-  <p class="largura assinatura">Cristiano Raffi Cunha, Pelotas, RS</p>
+</section>
+<footer class="rodape">
+  <div class="largura rodape-grade">
+    <div class="rodape-nome">
+      <p class="marca">{{ partial "simbolo.html" . }}Cristiano Raffi Cunha</p>
+      <p>Staff Software Engineer &amp; Arquiteto de Software<br>Pelotas, RS</p>
+      <p><a href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
+    </div>
+    <nav aria-label="Páginas">
+      <h2>Site</h2>
+      <ul>{{ range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+    </nav>
+    <nav aria-label="Cursos">
+      <h2>Cursos</h2>
+      <ul>{{ range hugo.Data.cursos }}<li><a href="{{ .url }}">{{ .nome }}</a><span>{{ .onde }}</span></li>{{ end }}</ul>
+    </nav>
+    <nav aria-label="Perfis">
+      <h2>Perfis</h2>
+      <ul>
+        <li><a rel="me" href="{{ $p.links.linkedin }}">LinkedIn</a></li>
+        <li><a rel="me" href="{{ $p.links.github }}">GitHub</a></li>
+        <li><a rel="me" href="{{ $p.links.youtube }}">YouTube</a></li>
+        <li><a rel="me" href="{{ $p.links.slideshare }}">SlideShare</a></li>
+      </ul>
+    </nav>
+  </div>
 </footer>

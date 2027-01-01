@@ -7,9 +7,10 @@
       <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
       <p class="lead">Há mais de 10 anos construo sistemas resilientes e escaláveis. Hoje faço isso com segurança no centro do desenho, em um time de Engenharia de Plataforma.</p>
       <p class="botoes">
-        <a class="botao" href="mailto:{{ $p.email }}">Fale comigo</a>
+        <a class="botao" href="{{ $p.links.linkedin }}">{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
       </p>
+      {{ partial "redes.html" . }}
     </div>
     {{ partial "foto.html" (dict "nome" "cristiano-cunha-palestrando" "larguras" (slice 640 1000 1600) "w" 1600 "h" 1534 "sizes" "(max-width: 820px) 100vw, 52vw" "class" "retrato" "prioridade" true "alt" "Cristiano Raffi Cunha falando ao microfone durante uma palestra") }}
   </div>
@@ -85,6 +86,14 @@
     <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
     </div>
     {{ partial "laboratorio.html" (first 6 hugo.Data.laboratorio) }}
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="largura">
+    <h2>Cursos que criei</h2>
+    <p class="intro">Ensino arquitetura de software no Tech Leads Club e na Udemy.</p>
+    {{ partial "cursos.html" . }}
   </div>
 </section>
 

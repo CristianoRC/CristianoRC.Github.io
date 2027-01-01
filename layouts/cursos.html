@@ -1,15 +1,9 @@
 {{ define "main" }}
 {{ partial "titulo.html" . }}
 <section class="bloco">
-  <div class="largura duas">
-    {{ range hugo.Data.cursos }}
-    <article class="curso" id="{{ .id }}">
-      <h2>{{ .nome }}</h2>
-      <p>{{ .texto }}</p>
-      <p><strong>{{ .fato }}</strong></p>
-      <p><a class="botao" href="{{ .url }}">Acessar o curso</a></p>
-    </article>
-    {{ end }}
+  <div class="largura">
+    <h2 class="oculto">Cursos disponíveis</h2>
+    {{ partial "cursos.html" . }}
   </div>
 </section>
 <section class="bloco alternado">

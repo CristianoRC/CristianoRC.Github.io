@@ -1,6 +1,6 @@
 <header class="topo">
   <div class="largura topo-linha">
-    <a class="marca" href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Cristiano Cunha</a>
+    <a class="marca" href="/"{{ if .IsHome }} aria-current="page"{{ end }}>{{ partial "simbolo.html" . }}Cristiano Cunha</a>
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" aria-label="Principal">
       <ul>
