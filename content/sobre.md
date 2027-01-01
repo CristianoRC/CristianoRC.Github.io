@@ -6,7 +6,7 @@ lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que ague
 lastmod: 2027-01-01
 ---
 
-Sou Cristiano Raffi Cunha, de Pelotas, no Rio Grande do Sul. Trabalho com software há mais de 10 anos, a maior parte deles em sistemas distribuídos e nas plataformas que os sustentam.
+Sou Cristiano Raffi Cunha. Trabalho com software há mais de 10 anos, a maior parte deles em sistemas distribuídos e nas plataformas que os sustentam, de Pelotas, no Rio Grande do Sul.
 
 Hoje sou Staff Software Engineer na Akad Seguros, no time de Engenharia de Plataforma. É um papel transversal: defino os padrões de arquitetura, avalio trade-offs com as lideranças técnicas e reduzo riscos antes que custem caro. Uso IA no desenvolvimento desde quando ainda era copiar e colar no ChatGPT, antes de existir integração com as ferramentas. Hoje ela está em todo o meu ciclo, do desenho ao código, com a mesma régua de qualquer outro código: contexto claro, revisão do que sai e testes. Também construí soluções com LLMs que revisam pull requests e fazem análise de segurança.
 
