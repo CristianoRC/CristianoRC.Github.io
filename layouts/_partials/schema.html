@@ -7,6 +7,7 @@
   {{- with .url }}{{ $cred = merge $cred (dict "url" .) }}{{ end -}}
   {{- $creds = $creds | append $cred -}}
 {{- end -}}
+{{- $creds = $creds | append (dict "@type" "EducationalOccupationalCredential" "name" "Microsoft MVP 2025-2026, Developer Technologies (.NET)" "url" $p.mvpCredly "recognizedBy" (dict "@type" "Organization" "name" "Microsoft")) -}}
 {{- $comunidades := slice -}}
 {{- range where hugo.Data.comunidades "canal" "!=" true -}}
   {{- $comunidades = $comunidades | append (dict "@type" "Organization" "name" .nome "url" .url) -}}
@@ -30,7 +31,7 @@
   "hasCredential" $creds
   "award" "Microsoft MVP 2025-2026, Developer Technologies (.NET)"
   "affiliation" $comunidades
-  "sameAs" (slice $p.links.linkedin $p.links.github $p.links.youtube $p.links.slideshare $p.links.blog)
+  "sameAs" (slice $p.links.linkedin $p.links.github $p.links.youtube $p.links.slideshare $p.links.medium $p.links.blog)
 -}}
 {{- $graph := slice
   (dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" $p.nome "alternateName" $p.nomeCurto "inLanguage" "pt-BR" "publisher" (dict "@id" $pid))

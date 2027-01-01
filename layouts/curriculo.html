@@ -26,7 +26,7 @@
     <h2>Certificações</h2>
     <ul>{{ range hugo.Data.certificacoes }}<li>{{ if .url }}<a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }}</li>{{ end }}</ul>
     <h2>Reconhecimento</h2>
-    <p>Microsoft MVP, ciclo 2025 a 2026, na categoria Developer Technologies (.NET). Reconhecimento concedido pela Microsoft por contribuições técnicas e compartilhamento de conhecimento com a comunidade.</p>
+    <p><a href="{{ site.Params.mvpCredly }}"{{ partial "externo.html" site.Params.mvpCredly | safeHTMLAttr }}>Microsoft MVP, ciclo 2025 a 2026</a>, na categoria Developer Technologies (.NET). Reconhecimento concedido pela Microsoft por contribuições técnicas e compartilhamento de conhecimento com a comunidade.</p>
   </aside>
 </div>
 {{ end }}
