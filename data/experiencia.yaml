@@ -8,7 +8,8 @@
         - Padronizei a base da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, entregando aos times um caminho pronto para criar serviços e colocá-los em produção com segurança.
         - Estabeleci métricas, monitoramento e práticas de FinOps na plataforma, dando a engenharia e liderança visibilidade da saúde dos serviços e do custo de cloud.
         - Atuo de forma transversal com as lideranças técnicas, avaliando trade-offs entre negócio, engenharia e operação, reduzindo riscos técnicos e fazendo mentoria de engenheiros.
-      tecnologias: AWS, Azure, Kubernetes, Terraform, Observabilidade, FinOps, .NET e C#, Microsserviços, DevSecOps, CI/CD
+        - Uso IA e LLMs em todo o ciclo de desenvolvimento, do desenho ao código, com revisão, testes e os mesmos padrões de qualidade de qualquer outro código, e levo LLMs para as pipelines em revisão de pull requests e análise de segurança.
+      tecnologias: AWS, Azure, Kubernetes, Terraform, Observabilidade, FinOps, .NET e C#, Microsserviços, DevSecOps, CI/CD, IA e LLMs
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:
