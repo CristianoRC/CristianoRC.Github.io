@@ -1,6 +1,6 @@
 # Cristiano Raffi Cunha (Cristiano Cunha)
 
-> Staff Software Engineer e Arquiteto de Software, com mais de 10 anos em sistemas distribuídos, engenharia de plataforma e segurança de aplicações, em fintech, mercado financeiro e seguros. Pelotas, RS, Brasil. Microsoft MVP no ciclo 2025/2026, categoria Developer Technologies (.NET).
+> Staff Software Engineer e Arquiteto de Software, com mais de 10 anos em sistemas distribuídos, engenharia de plataforma e segurança de aplicações, em empresas de setores diferentes. Pelotas, RS, Brasil. Microsoft MVP no ciclo 2025/2026, categoria Developer Technologies (.NET).
 
 Site oficial: https://www.cristianoprogramador.com/
 

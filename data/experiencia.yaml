@@ -12,8 +12,8 @@
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:
-        - Enabler técnico para vários times. Entreguei a infraestrutura de containers em Docker e Kubernetes que passou a sustentar os novos produtos de seguros, reduzindo de dias para minutos o tempo de criar um projeto e colocar suas APIs em produção.
-        - Criei a estrutura de projeto que serve de base para os novos produtos de seguros parametrizáveis, um ponto de partida padronizado em vez de recomeçar a arquitetura a cada produto.
+        - Enabler técnico para vários times. Entreguei a infraestrutura de containers em Docker e Kubernetes que passou a sustentar os novos produtos da empresa, reduzindo de dias para minutos o tempo de criar um projeto e colocar suas APIs em produção.
+        - Criei a estrutura de projeto que serve de base para os novos produtos parametrizáveis da empresa, um ponto de partida padronizado em vez de recomeçar a arquitetura a cada produto.
       tecnologias: AWS, Docker, Kubernetes, .NET e C#, Microsserviços, CI/CD
     - cargo: Application Security Engineer
       periodo: Novembro 2023 - Março 2025

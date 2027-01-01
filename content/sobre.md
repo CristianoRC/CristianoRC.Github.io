@@ -1,12 +1,12 @@
 ---
 title: Sobre Cristiano Cunha
 seoTitle: Sobre Cristiano Raffi Cunha | Staff Software Engineer
-description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos para produtos financeiros e plataformas."
+description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos desenhando sistemas distribuídos e as plataformas que os sustentam."
 lead: Staff Software Engineer e Arquiteto de Software. Desenho sistemas que aguentam crescer, a plataforma que os sustenta e ajudo times a tomar decisões de arquitetura que não viram gargalo depois.
 lastmod: 2027-01-01
 ---
 
-Sou Cristiano Raffi Cunha, mais conhecido como Cristiano Cunha. Moro em Pelotas, no Rio Grande do Sul, e trabalho com software há mais de 10 anos, a maior parte deles em sistemas distribuídos para produtos financeiros e plataformas.
+Sou Cristiano Raffi Cunha, mais conhecido como Cristiano Cunha. Moro em Pelotas, no Rio Grande do Sul, e trabalho com software há mais de 10 anos, a maior parte deles em sistemas distribuídos e nas plataformas que os sustentam, em empresas de setores diferentes.
 
 Hoje sou Staff Software Engineer na Akad Seguros, no time de Engenharia de Plataforma. Meu papel é transversal: defino padrões de arquitetura, ajudo lideranças técnicas a decidir a direção de tecnologia, avalio trade-offs entre negócio, engenharia e operação e reduzo riscos técnicos antes que custem caro. Também levo IA e LLMs para dentro do processo de engenharia, como na revisão de código e na análise de segurança.
 
@@ -14,7 +14,7 @@ Hoje sou Staff Software Engineer na Akad Seguros, no time de Engenharia de Plata
 
 Comecei como desenvolvedor full stack, participando de tudo: do levantamento de requisitos ao deploy. Como líder técnico na Usabit, passei a olhar mais para o negócio e para a arquitetura do que era construído.
 
-Na SellersFi, ajudei a desenhar e construir do zero os sistemas de transações e extratos de uma conta digital, com microsserviços e eventos. Na Vórtx, participei do desenho da arquitetura de serviços para o mercado financeiro.
+Na SellersFi, ajudei a desenhar e construir do zero os sistemas de transações e extratos de uma conta digital, com microsserviços e eventos. Na Vórtx, participei do desenho da arquitetura de serviços com exigências regulatórias e de controle de acesso.
 
 [Veja minha experiência completa](/curriculo/)
 
