@@ -26,7 +26,7 @@ Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o p
 
 ## Ensinar faz parte do trabalho
 
-Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos, no Tech Leads Club, e sobre Redis, na Udemy. Também já dei mais de 30 palestras.
+Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos, no Tech Leads Club, e sobre Redis, na Udemy. Também já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
 
 Explicar bem uma decisão de arquitetura é o que faz um padrão ser adotado por vários times.
 
