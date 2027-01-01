@@ -1,0 +1,17 @@
+{{- /*
+  Atributos para abrir um link externo em outra aba.
+  Recebe a URL (string) ou um dict com "url" e, opcionalmente, "rel".
+  Links internos (relativos ou do próprio site) saem sem target.
+  Uso: {{ partial "externo.html" .url | safeHTMLAttr }}
+       {{ partial "externo.html" (dict "url" .url "rel" "me") | safeHTMLAttr }}
+*/ -}}
+{{- $url := . -}}
+{{- $rel := slice -}}
+{{- if reflect.IsMap . -}}
+  {{- $url = .url -}}
+  {{- with .rel }}{{ $rel = $rel | append . }}{{ end -}}
+{{- end -}}
+{{- if and (hasPrefix $url "http") (not (hasPrefix $url site.BaseURL)) -}}
+  {{- $rel = $rel | append "noopener" }} target="_blank"
+{{- end -}}
+{{- with $rel }} rel="{{ delimit . " " }}"{{ end -}}

@@ -7,7 +7,7 @@
       <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
       <p class="lead">Há mais de 10 anos desenho e construo sistemas resilientes, escaláveis e seguros. Hoje defino padrões de arquitetura e ajudo outros times a entregar melhor.</p>
       <p class="botoes">
-        <a class="botao" href="{{ $p.links.linkedin }}">{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
+        <a class="botao" href="{{ $p.links.linkedin }}"{{ partial "externo.html" $p.links.linkedin | safeHTMLAttr }}>{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
       </p>
       {{ partial "redes.html" . }}
@@ -106,7 +106,7 @@
         <li>
           <h3>{{ .nome }}</h3>
           <p>{{ .texto }}</p>
-          <p><a href="{{ .url }}" aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p>
+          <p><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }} aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p>
         </li>
         {{ end }}
       </ul>
@@ -114,7 +114,7 @@
     <div>
       <h2>Artigos</h2>
       {{ partial "artigos.html" (where hugo.Data.artigos "home" true) }}
-      <p class="mais"><a href="{{ $p.links.blog }}">Ler o blog</a></p>
+      <p class="mais"><a href="{{ $p.links.blog }}"{{ partial "externo.html" $p.links.blog | safeHTMLAttr }}>Ler o blog</a></p>
     </div>
   </div>
 </section>

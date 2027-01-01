@@ -3,7 +3,7 @@
   <li>
     <h3>{{ .nome }}</h3>
     <p>{{ .texto }}</p>
-    <p class="acoes"><a href="{{ .repo }}" aria-label="Código: {{ .nome }}">Código</a>{{ with .video }}<a href="{{ . }}" aria-label="Vídeo: {{ $item.nome }}">Vídeo</a>{{ end }}</p>
+    <p class="acoes"><a href="{{ .repo }}"{{ partial "externo.html" .repo | safeHTMLAttr }} aria-label="Código: {{ .nome }}">Código</a>{{ with .video }}<a href="{{ . }}"{{ partial "externo.html" . | safeHTMLAttr }} aria-label="Vídeo: {{ $item.nome }}">Vídeo</a>{{ end }}</p>
   </li>
   {{ end }}
 </ul>

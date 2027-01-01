@@ -11,7 +11,7 @@
     <h2>Para praticar</h2>
     <ul class="projetos lado">
       {{ range hugo.Data.projetos }}
-      <li><h3>{{ .nome }}</h3><p>{{ .texto }}</p><p><a href="{{ .url }}" aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p></li>
+      <li><h3>{{ .nome }}</h3><p>{{ .texto }}</p><p><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }} aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p></li>
       {{ end }}
     </ul>
   </div>

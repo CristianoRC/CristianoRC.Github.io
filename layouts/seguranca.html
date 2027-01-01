@@ -43,7 +43,7 @@
       <h2>Palestra e certificação</h2>
       <ul class="artigos">
         <li><a href="/palestras/#palestra-seguranca-desenvolvedores">Segurança para pessoas desenvolvedoras</a></li>
-        {{ range where hugo.Data.certificacoes "seguranca" true }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}
+        {{ range where hugo.Data.certificacoes "seguranca" true }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a></li>{{ end }}
       </ul>
     </div>
   </div>

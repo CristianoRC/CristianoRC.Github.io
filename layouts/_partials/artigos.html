@@ -1,5 +1,5 @@
 <ul class="artigos">
   {{ range . }}
-  <li><a href="{{ .url }}">{{ .titulo }}</a> <time datetime="{{ time.Format "2006-01-02" .data }}">{{ time.Format "01/2006" .data }}</time></li>
+  <li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .titulo }}</a> <time datetime="{{ time.Format "2006-01-02" .data }}">{{ time.Format "01/2006" .data }}</time></li>
   {{ end }}
 </ul>

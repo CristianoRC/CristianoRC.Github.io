@@ -1,6 +1,6 @@
 {{- $l := site.Params.links -}}
 <ul class="redes">
-  <li><a rel="me" href="{{ $l.github }}">{{ partial "icone.html" "github" }}GitHub</a></li>
-  <li><a rel="me" href="{{ $l.youtube }}">{{ partial "icone.html" "youtube" }}YouTube</a></li>
-  <li><a rel="me" href="{{ $l.blog }}">{{ partial "icone.html" "rss" }}Blog</a></li>
+  <li><a href="{{ $l.github }}"{{ partial "externo.html" (dict "url" $l.github "rel" "me") | safeHTMLAttr }}>{{ partial "icone.html" "github" }}GitHub</a></li>
+  <li><a href="{{ $l.youtube }}"{{ partial "externo.html" (dict "url" $l.youtube "rel" "me") | safeHTMLAttr }}>{{ partial "icone.html" "youtube" }}YouTube</a></li>
+  <li><a href="{{ $l.blog }}"{{ partial "externo.html" (dict "url" $l.blog "rel" "me") | safeHTMLAttr }}>{{ partial "icone.html" "rss" }}Blog</a></li>
 </ul>
