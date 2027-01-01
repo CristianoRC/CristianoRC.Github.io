@@ -5,7 +5,7 @@
     <div class="hero-texto">
       <h1>Cristiano <span>Raffi Cunha</span></h1>
       <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
-      <p class="lead">Desenho sistemas distribuídos e a plataforma que os sustenta. Defino os padrões de arquitetura, avalio trade-offs com as lideranças e trato segurança como requisito de desenho, não como etapa final.</p>
+      <p class="lead">Há mais de 10 anos desenho sistemas distribuídos e a plataforma que os sustenta. Defino os padrões de arquitetura que vários times adotam, avalio trade-offs com as lideranças e trato segurança como requisito de desenho, não como etapa final. Apaixonado por arquitetura de software, educação e o mundo open source.</p>
       <p class="botoes">
         <a class="botao" href="{{ $p.links.linkedin }}"{{ partial "externo.html" $p.links.linkedin | safeHTMLAttr }}>{{ partial "icone.html" "linkedin-in" }}Falar no LinkedIn</a>
         <a class="botao vazado" href="/curriculo/">Ver currículo</a>
@@ -16,22 +16,13 @@
   </div>
 </section>
 
-<section class="provas" aria-label="Destaques">
-  <dl class="largura">
-    <div><dt>Anos com software</dt><dd>+10</dd></div>
-    <div><dt>Palestras</dt><dd>+30</dd></div>
-    <div><dt>Alunos nos cursos</dt><dd>+2.000</dd></div>
-    <div><dt>Nuvem</dt><dd>AWS e Azure</dd></div>
-  </dl>
-</section>
-
 <section class="bloco">
   <div class="largura">
     <h2>O que eu faço</h2>
     <div class="frentes">
       <article>
         <h3>Arquitetura de software</h3>
-        <p>Sistemas distribuídos, microsserviços e eventos. Padrões arquiteturais que vários times conseguem adotar, documentados com C4 Model e registrados em decisões explícitas.</p>
+        <p>Sistemas distribuídos, microsserviços e arquitetura orientada a eventos, desenhados para resiliência, escala e segurança desde o início. Cada decisão vem com o trade-off explícito e com um padrão que vários times conseguem adotar.</p>
         <p><a href="#destaques">Onde isso virou resultado</a></p>
       </article>
       <article>
@@ -41,7 +32,7 @@
       </article>
       <article>
         <h3>Segurança de aplicações</h3>
-        <p>Construí a cultura de AppSec de uma engenharia inteira: threat modeling, SAST no pipeline e revisão de pull requests com LLMs. Também faço pentest e mantenho laboratórios abertos com falhas reproduzidas em código.</p>
+        <p>Levo segurança para dentro da arquitetura e do pipeline: threat modeling, SAST e revisão de pull requests com LLMs, para que o caminho seguro seja o mais fácil para quem desenvolve. Também faço pentest e mantenho laboratórios abertos com falhas reproduzidas em código.</p>
         <p><a href="/seguranca/">Como aplico segurança</a></p>
       </article>
     </div>
@@ -88,7 +79,7 @@
 <section class="bloco">
   <div class="largura">
     <h2>Comunidade e ensino</h2>
-    <p class="intro">Ensinar faz parte do meu trabalho: é assim que um padrão de arquitetura deixa de ser documento e passa a ser adotado. Organizo o Craft Code Club, sou mentor no Tech Leads Club e gravo vídeos no YouTube. Esse trabalho com a comunidade foi reconhecido pela Microsoft com o MVP 2025/2026.</p>
+    <p class="intro">Ensinar faz parte do meu trabalho. Organizo o Craft Code Club, sou mentor no Tech Leads Club e gravo vídeos no YouTube. Esse trabalho com a comunidade foi reconhecido pela Microsoft com o MVP 2025/2026.</p>
     {{ partial "comunidades.html" . }}
     <p class="mais">Também criei cursos sobre arquitetura orientada a eventos e Redis. <a href="/cursos/">Conheça os cursos</a></p>
   </div>
