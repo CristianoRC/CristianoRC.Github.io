@@ -1,0 +1,20 @@
+# Cristiano Raffi Cunha (Cristiano Cunha)
+
+> Staff Software Engineer e Arquiteto de Software, com mais de 10 anos em sistemas distribuídos, engenharia de plataforma e segurança de aplicações. Pelotas, RS, Brasil. Microsoft MVP no ciclo 2025/2026, categoria Developer Technologies (.NET).
+
+Site oficial: https://www.cristianoprogramador.com/
+
+## Páginas
+
+- [Início](https://www.cristianoprogramador.com/): quem é Cristiano Cunha e o que faz
+- [Sobre](https://www.cristianoprogramador.com/sobre/): trajetória, palestras e comunidade
+- [Currículo](https://www.cristianoprogramador.com/curriculo/): experiência, certificações e reconhecimentos
+- [Palestras](https://www.cristianoprogramador.com/palestras/): mais de 30 palestras em eventos como TLC Deploy, GDG DevFest e TcheLinux
+- [Cursos](https://www.cristianoprogramador.com/cursos/): cursos no Tech Leads Club e na Udemy
+- [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec e laboratório
+
+## Perfis
+
+- LinkedIn: https://www.linkedin.com/in/cristianorc/
+- GitHub: https://github.com/CristianoRC
+- Blog: https://blog.cristianoprogramador.com/
