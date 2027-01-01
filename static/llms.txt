@@ -11,7 +11,7 @@ Site oficial: https://www.cristianoprogramador.com/
 - [Currículo](https://www.cristianoprogramador.com/curriculo/): experiência, certificações e reconhecimentos
 - [Conteúdos](https://www.cristianoprogramador.com/conteudos/): palestras (mais de 30, em eventos como TLC Deploy, GDG DevFest e TcheLinux), vídeos do YouTube e artigos
 - [Cursos](https://www.cristianoprogramador.com/cursos/): cursos no Tech Leads Club e na Udemy
-- [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec (SAST, autenticação e autorização, revisão de código com LLMs) e laboratórios abertos
+- [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec (threat modeling, SAST, autenticação e autorização, revisão de código com LLMs, pentest em outras empresas e parceiros) e laboratórios abertos
 
 ## Comunidade e ensino
 
