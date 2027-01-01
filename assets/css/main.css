@@ -184,6 +184,9 @@ a:hover { text-decoration-thickness: 2px; }
 .contato .botao:hover, .curso .botao:hover { background: #dfe8ec; border-color: #dfe8ec; }
 .contato .botao.vazado { background: none; color: #fff; }
 .contato .botao.vazado:hover { background: rgb(255 255 255 / .12); border-color: #fff; }
+.contato .redes { margin-top: .75rem; justify-content: center; }
+.contato .redes a { color: #fff; }
+.contato-grade > .contato-acoes { flex: 0 1 auto; display: flex; flex-direction: column; align-items: center; }
 .rodape { padding-block: 3.5rem; font-size: .95rem; }
 .rodape-grade { display: grid; grid-template-columns: 1.6fr .7fr 1.3fr .7fr; gap: 2.5rem 3rem; }
 .rodape .marca { margin-bottom: .75rem; }
@@ -212,6 +215,8 @@ a:hover { text-decoration-thickness: 2px; }
   .rodape-nome { grid-column: 1 / -1; }
   .rodape-grade nav:nth-of-type(2) { order: 3; grid-column: 1 / -1; }
   .rodape a { padding-block: .4rem; }
+  .contato-grade > .contato-acoes { align-items: flex-start; }
+  .contato .redes { justify-content: flex-start; }
   .texto-foto { grid-template-rows: none; }
   .texto-foto .texto { grid-row: auto; }
   .texto-foto figure { grid-column: auto; }
@@ -242,7 +247,4 @@ a:hover { text-decoration-thickness: 2px; }
 .redes { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin-top: 1.25rem; }
 .redes a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; color: #d6dce2; text-decoration: none; }
 .redes a:hover { color: #fff; text-decoration: underline; }
-.contato .redes { margin-top: .75rem; }
-.contato .redes a { color: #fff; }
-.contato-grade > .contato-acoes { flex: 0 1 auto; }
 @media (max-width: 359px) { .topo .simbolo { display: none; } }
