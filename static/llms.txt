@@ -19,7 +19,7 @@ Site oficial: https://www.cristianoprogramador.com/
 - Mentor no Tech Leads Club, comunidade com mais de 3.000 membros: https://www.techleads.club/
 - Canal no YouTube, com palestras gravadas, a série Segurança para pessoas desenvolvedoras e laboratórios explicados, com mais de 3.000 inscritos: https://www.youtube.com/@CristianoRaffiCunha
 
-## Perfis
+## Links
 
 - LinkedIn: https://www.linkedin.com/in/cristianorc/
 - GitHub: https://github.com/CristianoRC

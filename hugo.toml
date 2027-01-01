@@ -25,26 +25,26 @@ enableRobotsTXT = true
   changefreq = 'monthly'
 
 [[menus.main]]
+  name = 'Início'
+  pageRef = '/'
+  weight = 1
+[[menus.main]]
   name = 'Sobre'
   pageRef = '/sobre'
-  weight = 1
+  weight = 2
 [[menus.main]]
   name = 'Segurança'
   pageRef = '/seguranca'
-  weight = 3
+  weight = 4
 [[menus.main]]
   name = 'Conteúdos'
   pageRef = '/conteudos'
-  weight = 4
+  weight = 5
 [[menus.main]]
   name = 'Cursos'
   pageRef = '/cursos'
-  weight = 5
+  weight = 6
 [[menus.main]]
   name = 'Currículo'
   pageRef = '/curriculo'
-  weight = 2
-[[menus.main]]
-  name = 'Blog'
-  url = 'https://blog.cristianoprogramador.com/'
-  weight = 6
+  weight = 3
