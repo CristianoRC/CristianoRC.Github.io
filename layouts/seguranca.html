@@ -22,30 +22,35 @@
 <section class="bloco alternado">
   <div class="largura">
     <h2>Na prática</h2>
-    <p class="intro">Trabalhei como Application Security Engineer na Akad Seguros e levei essa experiência para o papel de Staff Software Engineer, onde segurança é um dos critérios de arquitetura. Antes disso, trabalhei com autenticação e autorização no mercado financeiro, na Vórtx.</p>
+    <p class="intro">Fui Application Security Engineer na Akad Seguros e levei essa bagagem para o papel de Staff Software Engineer, onde segurança é um dos critérios de arquitetura. Antes, construí os serviços de autenticação e autorização de uma plataforma do mercado financeiro, na Vórtx.</p>
+    <ul class="artigos">
+      <li>Cultura de AppSec na engenharia: guidelines e apoio próximo aos times, para segurança virar prática contínua em vez de etapa final de validação.</li>
+      <li>SAST e controles automatizados no pipeline, com remediação conduzida junto aos times.</li>
+      <li>Revisão de pull requests e análise de segurança com LLMs, ampliando cobertura sem criar gargalo na entrega.</li>
+      <li>Projetos de autenticação e autorização, arquiteturas seguras e estratégia de segurança em cloud.</li>
+      {{ range where hugo.Data.certificacoes "seguranca" true }}<li>Certificação <a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>.</li>{{ end }}
+    </ul>
     <p class="mais"><a href="/curriculo/">Ver a experiência completa</a></p>
   </div>
 </section>
 <section class="bloco escuro">
   <div class="largura">
     <h2>Laboratórios abertos</h2>
-    <p class="intro">Código para reproduzir cada falha ou técnica, e vídeo explicando quando há um.</p>
-    {{ partial "laboratorio.html" hugo.Data.laboratorio }}
+    <p class="intro">Código para reproduzir cada falha ou técnica, com a correção ao lado e vídeo explicando quando há um.</p>
+    {{ partial "laboratorio.html" (where hugo.Data.laboratorio "serie" "!=" true) }}
+  </div>
+</section>
+<section class="bloco alternado">
+  <div class="largura">
+    <h2>Segurança para pessoas desenvolvedoras</h2>
+    <p class="intro">Série em vídeo e palestra com os ataques clássicos de aplicações web, cada um reproduzido em código aberto, para o time inteiro entender o que está defendendo. <a href="https://www.youtube.com/playlist?list=PLS3hxWuvG4I33IF60RoUZcAm_oSWQxhnK" target="_blank" rel="noopener">Ver a playlist no YouTube</a> ou <a href="/palestras/#palestra-seguranca-desenvolvedores">os slides</a>.</p>
+    {{ partial "laboratorio.html" (where hugo.Data.laboratorio "serie" true) }}
   </div>
 </section>
 <section class="bloco">
-  <div class="largura duas">
-    <div>
-      <h2>Artigos</h2>
-      {{ partial "artigos.html" (where hugo.Data.artigos "seguranca" true) }}
-    </div>
-    <div>
-      <h2>Palestra e certificação</h2>
-      <ul class="artigos">
-        <li><a href="/palestras/#palestra-seguranca-desenvolvedores">Segurança para pessoas desenvolvedoras</a></li>
-        {{ range where hugo.Data.certificacoes "seguranca" true }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a></li>{{ end }}
-      </ul>
-    </div>
+  <div class="largura">
+    <h2>Artigos</h2>
+    {{ partial "artigos.html" (where hugo.Data.artigos "seguranca" true) }}
   </div>
 </section>
 {{ end }}

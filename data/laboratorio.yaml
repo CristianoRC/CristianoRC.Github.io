@@ -1,32 +1,34 @@
+# serie: true marca os ataques clássicos da série "Segurança para pessoas desenvolvedoras".
+# Eles ficam fora da home e, na página de segurança, aparecem junto da palestra e da playlist.
+- nome: Crypto-shredding
+  texto: Esquecer um cliente (LGPD) apagando só a chave que cifra os dados dele, com envelope encryption. Sem varrer backups nem réplicas.
+  repo: https://github.com/CristianoRC/crypto-shredding
+- nome: Banco de dados sem senha
+  texto: SQL Server e PostgreSQL autenticados com tokens do Entra ID em aplicações .NET. Nenhuma credencial de banco em variável de ambiente ou cofre.
+  repo: https://github.com/CristianoRC/azure-ad-database-auth-poc
+- nome: ReDoS
+  texto: Uma expressão regular mal escrita que derruba o serviço, com teste de carga para provar e a correção ao lado.
+  repo: https://github.com/CristianoRC/ReDos
+- nome: NoSQL Injection
+  texto: Injeção também existe fora do SQL. Exemplos com MongoDB e Redis, e o que muda na defesa.
+  repo: https://github.com/CristianoRC/NoSql-Injection
+  video: https://youtu.be/BhkvO2Hcv2g
+- nome: HTTP Parameter Pollution
+  texto: O que cada servidor faz quando recebe o mesmo parâmetro mais de uma vez, e como isso vira bypass de validação.
+  repo: https://github.com/CristianoRC/http-parameter-pollution
+  video: https://www.youtube.com/watch?v=9Kca4Jp5Vbo
 - nome: XSS
+  serie: true
   texto: Como um script injetado chega ao navegador da vítima e rouba um token guardado no localStorage.
   repo: https://github.com/CristianoRC/XSS-Exemplo
   video: https://www.youtube.com/watch?v=HQUCYEr50wc
 - nome: IDOR
+  serie: true
   texto: O que acontece quando a API confia no ID que veio na requisição, e como se proteger.
   repo: https://github.com/CristianoRC/IDOR-Exemplo
   video: https://www.youtube.com/watch?v=CKMyNSCMRiU
-- nome: NoSQL Injection
-  texto: Injeção também existe fora do SQL. Exemplos com MongoDB e Redis.
-  repo: https://github.com/CristianoRC/NoSql-Injection
-  video: https://youtu.be/BhkvO2Hcv2g
 - nome: Open Redirect
+  serie: true
   texto: Um redirecionamento sem validação vira isca de phishing. Versões com e sem a falha.
   repo: https://github.com/CristianoRC/Open-Redirect-Exemplo
   video: https://www.youtube.com/watch?v=WFU_n8hl-8g
-- nome: HTTP Parameter Pollution
-  texto: O que o servidor faz quando recebe o mesmo parâmetro mais de uma vez.
-  repo: https://github.com/CristianoRC/http-parameter-pollution
-  video: https://www.youtube.com/watch?v=9Kca4Jp5Vbo
-- nome: ReDoS
-  texto: Uma expressão regular mal escrita que derruba o serviço, com teste de carga para provar.
-  repo: https://github.com/CristianoRC/ReDos
-- nome: Crypto-shredding
-  texto: Esquecer um cliente (LGPD) apagando só a chave que cifra os dados dele, com envelope encryption.
-  repo: https://github.com/CristianoRC/crypto-shredding
-- nome: Banco de dados sem senha
-  texto: SQL Server e PostgreSQL autenticados com tokens do Entra ID em aplicações .NET.
-  repo: https://github.com/CristianoRC/azure-ad-database-auth-poc
-- nome: Criptografia e hash
-  texto: Estudos de AES, criptografia assimétrica, Bcrypt e Argon2.
-  repo: https://github.com/CristianoRC/Criptografia-Hash
