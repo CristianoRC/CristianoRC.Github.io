@@ -20,7 +20,7 @@ Na SellersFi, ajudei a desenhar e construir do zero os sistemas de transações 
 
 ## Segurança como parte da arquitetura
 
-Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o papel de Staff. Para mim, segurança é um requisito de arquitetura, como escala e resiliência: entra no desenho, e não no final.
+Segurança me acompanha desde o começo da carreira e ganhou peso quando passei a construir sistemas para fintechs e corretoras, onde uma falha custa dinheiro e confiança. Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o papel de Staff. Para mim, segurança é um requisito de arquitetura, como escala e resiliência: entra no desenho, e não no final.
 
 [Veja como aplico segurança](/seguranca/)
 
