@@ -4,14 +4,15 @@
     - cargo: Staff Software Engineer
       periodo: Junho 2025 - Atual
       texto:
-        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Defino padrões arquiteturais, promovo segurança desde a concepção e faço mentoria de engenheiros.
-        - Trabalho com infraestrutura e com a frente de segurança, para que os times de produto possam focar no negócio.
-      tecnologias: Arquitetura de software, Kubernetes, Azure, Microsserviços
+        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Criei a estratégia de tecnologia e os padrões arquiteturais adotados pela engenharia, com segurança desde a concepção e mentoria de engenheiros.
+        - Construo o golden path da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, com observabilidade e FinOps, para que os times de produto possam focar no negócio.
+      tecnologias: Arquitetura de software, AWS, Azure, Kubernetes, Terraform, Microsserviços, FinOps
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:
         - Atuei como enabler para outras equipes, acelerando o desenvolvimento e a entrega de projetos com arquiteturas escaláveis e seguras.
-      tecnologias: Arquitetura de software, Kubernetes, Azure, Microsserviços
+        - Entreguei a infraestrutura de containers em Docker e Kubernetes que sustenta os novos produtos de seguros, reduzindo de dias para minutos o tempo de criar um projeto e colocar suas APIs em produção.
+      tecnologias: Arquitetura de software, AWS, Kubernetes, Docker, Microsserviços, CI/CD
     - cargo: Application Security Engineer
       periodo: Novembro 2023 - Março 2025
       texto:
