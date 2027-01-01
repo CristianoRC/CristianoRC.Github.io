@@ -4,7 +4,7 @@
   <dl class="largura">
     <div><dt>Laboratórios abertos</dt><dd>{{ len hugo.Data.laboratorio }}</dd></div>
     <div><dt>Ataques reproduzidos em vídeo</dt><dd>{{ len (where hugo.Data.laboratorio "video" "!=" nil) }}</dd></div>
-    <div><dt>No pipeline</dt><dd>SAST, DAST e LLMs</dd></div>
+    <div><dt>Do desenho ao ataque</dt><dd>Threat modeling e pentest</dd></div>
     <div><dt>Certificação</dt><dd>API Security Analyst</dd></div>
   </dl>
 </section>
@@ -14,7 +14,7 @@
     <div class="frentes">
       <article>
         <h3>No desenho</h3>
-        <p>Autenticação, autorização e proteção de dados entram na arquitetura antes do código, como critérios de desenho ao lado de escala e resiliência. Crypto-shredding e banco de dados sem senha nasceram assim.</p>
+        <p>Threat modeling, autenticação, autorização e proteção de dados entram na arquitetura antes do código, como critérios de desenho ao lado de escala e resiliência. Crypto-shredding e banco de dados sem senha nasceram assim.</p>
       </article>
       <article>
         <h3>No código</h3>
@@ -22,7 +22,7 @@
       </article>
       <article>
         <h3>Nas pessoas</h3>
-        <p>Guidelines, mentoria, palestras e laboratórios com o ataque reproduzido em código. Quem entende o ataque escreve uma defesa melhor, e segurança vira prática contínua em vez de etapa final.</p>
+        <p>Guidelines, mentoria, palestras e laboratórios com o ataque reproduzido em código. Faço pentest em aplicações de outras empresas e parceiros, e trago o que aparece lá para quem desenvolve: quem entende o ataque escreve uma defesa melhor.</p>
       </article>
     </div>
   </div>
@@ -35,7 +35,8 @@
       <li>Cultura de AppSec na engenharia: guidelines e apoio próximo aos times, para segurança virar prática contínua em vez de etapa final de validação.</li>
       <li>SAST e controles automatizados no pipeline, com remediação conduzida junto aos times.</li>
       <li>Revisão de pull requests e análise de segurança com LLMs, ampliando cobertura sem criar gargalo na entrega.</li>
-      <li>Projetos de autenticação e autorização, arquiteturas seguras e estratégia de segurança em cloud.</li>
+      <li>Threat modeling no desenho de novas soluções, projetos de autenticação e autorização, arquiteturas seguras e estratégia de segurança em cloud.</li>
+      <li>Pentest em aplicações de outras empresas e parceiros: encontrar a falha do jeito que um atacante encontraria e devolver a correção.</li>
       {{ range where hugo.Data.certificacoes "seguranca" true }}<li>Certificação <a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>.</li>{{ end }}
     </ul>
     <p class="mais"><a href="/curriculo/">Ver a experiência completa</a></p>
