@@ -1,7 +1,9 @@
-- nome: "Microsoft Certified: Azure Developer Associate"
-  url: https://www.credly.com/badges/57c27aad-e70d-4401-bc41-780eb44db74e
-- nome: "Microsoft Certified: Azure Fundamentals"
+# Nomes conferidos no Credly em 2027-01-01. Sem url, o currículo mostra só o texto.
+- nome: Certified API Security Analyst (APIsec University)
   url: https://www.credly.com/badges/9fdf4e75-58c8-41d2-b618-28acf13ffe50
-- nome: "Microsoft Certified: Security, Compliance, and Identity Fundamentals"
-  url: https://www.credly.com/badges/8acf6390-ea02-415a-b2c2-66b708e2d127
   seguranca: true
+- nome: "Microsoft Certified: Azure Fundamentals"
+  url: https://www.credly.com/badges/57c27aad-e70d-4401-bc41-780eb44db74e
+- nome: Node.js Services Developer, JSNSD (The Linux Foundation)
+- nome: GitHub Foundations
+  url: https://www.credly.com/badges/8acf6390-ea02-415a-b2c2-66b708e2d127

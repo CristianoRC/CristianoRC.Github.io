@@ -22,11 +22,9 @@
     <h2>Contato</h2>
     <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br><a href="{{ site.Params.links.linkedin }}"{{ partial "externo.html" site.Params.links.linkedin | safeHTMLAttr }}>linkedin.com/in/cristianorc</a><br>Pelotas, RS</p>
     <h2>Especialidades</h2>
-    <p>Arquitetura de software, sistemas distribuídos, microsserviços, Event-Driven Architecture, C4 Model, segurança de aplicações, testes automatizados, AWS, Azure, Docker, Kubernetes, .NET e C#, bancos SQL e NoSQL.</p>
+    <p>Arquitetura de software, sistemas distribuídos, microsserviços, Event-Driven Architecture, C4 Model e ADRs, engenharia de plataforma (golden path, observabilidade, FinOps), segurança de aplicações e DevSecOps, AWS e Azure, Kubernetes e Terraform, .NET e C#, mensageria, Redis e bancos SQL e NoSQL, IA e LLMs aplicados à engenharia.</p>
     <h2>Certificações</h2>
-    <ul>{{ range hugo.Data.certificacoes }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a></li>{{ end }}</ul>
-    <h2>Cursos</h2>
-    <ul>{{ range hugo.Data.formacao }}<li>{{ if .url }}<a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }} – {{ .autor }}</li>{{ end }}</ul>
+    <ul>{{ range hugo.Data.certificacoes }}<li>{{ if .url }}<a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }}</li>{{ end }}</ul>
     <h2>Reconhecimento</h2>
     <p>Microsoft MVP, ciclo 2025 a 2026, na categoria Developer Technologies (.NET). Reconhecimento concedido pela Microsoft por contribuições técnicas e compartilhamento de conhecimento com a comunidade.</p>
   </aside>

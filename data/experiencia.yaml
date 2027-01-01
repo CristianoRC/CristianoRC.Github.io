@@ -4,50 +4,52 @@
     - cargo: Staff Software Engineer
       periodo: Junho 2025 - Atual
       texto:
-        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Criei a estratégia de tecnologia e os padrões arquiteturais adotados pela engenharia, com segurança desde a concepção e mentoria de engenheiros.
-        - Construo o golden path da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, com observabilidade e FinOps, para que os times de produto possam focar no negócio.
-      tecnologias: Arquitetura de software, AWS, Azure, Kubernetes, Terraform, Microsserviços, FinOps
+        - No time de Engenharia de Plataforma, construo o golden path, a observabilidade e as práticas de FinOps que sustentam os times de produto. Antes disso, no mesmo cargo, criei a estratégia de tecnologia e os padrões arquiteturais adotados pela engenharia.
+        - Padronizei a base da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, entregando aos times um caminho pronto para criar serviços e colocá-los em produção com segurança.
+        - Estabeleci métricas, monitoramento e práticas de FinOps na plataforma, dando a engenharia e liderança visibilidade da saúde dos serviços e do custo de cloud.
+        - Atuo de forma transversal com as lideranças técnicas, avaliando trade-offs entre negócio, engenharia e operação, reduzindo riscos técnicos e fazendo mentoria de engenheiros.
+      tecnologias: AWS, Azure, Kubernetes, Terraform, Observabilidade, FinOps, .NET e C#, Microsserviços, DevSecOps, CI/CD
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:
-        - Atuei como enabler para outras equipes, acelerando o desenvolvimento e a entrega de projetos com arquiteturas escaláveis e seguras.
-        - Entreguei a infraestrutura de containers em Docker e Kubernetes que sustenta os novos produtos de seguros, reduzindo de dias para minutos o tempo de criar um projeto e colocar suas APIs em produção.
-      tecnologias: Arquitetura de software, AWS, Kubernetes, Docker, Microsserviços, CI/CD
+        - Enabler técnico para vários times. Entreguei a infraestrutura de containers em Docker e Kubernetes que passou a sustentar os novos produtos de seguros, reduzindo de dias para minutos o tempo de criar um projeto e colocar suas APIs em produção.
+        - Criei a estrutura de projeto que serve de base para os novos produtos de seguros parametrizáveis, um ponto de partida padronizado em vez de recomeçar a arquitetura a cada produto.
+      tecnologias: AWS, Docker, Kubernetes, .NET e C#, Microsserviços, CI/CD
     - cargo: Application Security Engineer
       periodo: Novembro 2023 - Março 2025
       texto:
-        - Proteção dos sistemas do desenvolvimento à produção, com implementação de SAST, desenho de arquiteturas seguras e estratégias de segurança na cloud.
-        - Projetos de autenticação, autorização e correção de falhas de segurança.
-        - Criei projetos com LLMs para automatizar revisões de código em pull requests e análises de segurança.
-      tecnologias: LLM, SAST, DAST, Docker, C#, Azure, Microsserviços, CI/CD
+        - Construí a cultura de AppSec na engenharia, com guidelines e apoio próximo aos times, para que segurança virasse prática contínua do desenvolvimento em vez de etapa final de validação.
+        - Implantei SAST e controles automatizados no pipeline, conduzi a remediação de vulnerabilidades e estruturei projetos de autenticação e autorização.
+        - Criei soluções com LLMs para revisar pull requests e fazer análise de segurança, ampliando cobertura e velocidade de detecção sem criar gargalo na entrega.
+        - Desenho de arquiteturas seguras e estratégia de segurança em cloud.
+      tecnologias: AppSec, DevSecOps, LLM, SAST, DAST, Azure, Docker, C#, CI/CD
 - empresa: Vórtx
   periodo: "2023"
   cargos:
     - cargo: Senior Software Engineer
       periodo: Junho 2023 - Novembro 2023
       texto:
-        - Desenho da arquitetura, implementação e manutenção de serviços de autenticação, autorização, consultas formais, assembleias e geração de informes de rendimentos.
-      tecnologias: C#, Node.js, Docker, MongoDB, PostgreSQL, AWS, Lambda, SQS, SNS
+        - Desenho de arquitetura e construção de serviços críticos de plataforma para o mercado financeiro, com foco em processos regulatórios e controle de acesso.
+        - Viabilizei a votação de assembleias e consultas formais por WhatsApp e chatbot, com autenticação do investidor e trilha de auditoria dos votos.
+        - Entreguei os serviços de autenticação e autorização usados como base por outros produtos da plataforma.
+      tecnologias: C#, Node.js, React, AWS (Lambda, SQS, SNS), MongoDB, PostgreSQL, Docker
 - empresa: SellersFi
   periodo: 2021 - 2023
   cargos:
     - cargo: Desenvolvedor .NET Sênior
       periodo: Outubro 2021 - Abril 2023
       texto:
-        - No time de plataforma, responsável também por conta digital e cartão pré-pago empresarial, ajudei a desenhar e construir do zero os sistemas de transações, extratos e outros microsserviços do ecossistema.
+        - No time de plataforma de uma fintech, construí a base financeira sobre a qual os outros times plugavam seus produtos de conta digital e cartão corporativo pré-pago.
+        - Construí do zero o sistema de transações e extratos, núcleo financeiro consumido pelos produtos da empresa, com consistência e rastreabilidade das movimentações.
+        - Desenhei o ecossistema de microsserviços orientado a eventos, com contratos e eventos bem definidos, para que outros times lançassem produtos sem reimplementar regras financeiras.
       tecnologias: .NET, Azure Functions, Azure Service Bus, Microsserviços, Event-Driven Architecture
 - empresa: Trybe
   periodo: "2021"
   cargos:
-    - cargo: Especialista
-      periodo: Julho 2021 - Outubro 2021
+    - cargo: Instrutor e Especialista
+      periodo: Janeiro 2021 - Outubro 2021
       texto:
-        - Conduzi aulas ao vivo e ajudei na criação e na correção de conteúdos.
-      tecnologias: Node.js, Socket.IO, SQL, MongoDB, Docker
-    - cargo: Instrutor
-      periodo: Janeiro 2021 - Julho 2021
-      texto:
-        - Contato direto com as pessoas estudantes, gravação de conteúdos e técnicas de aprendizagem ativa.
+        - Aulas ao vivo, criação e correção de conteúdos e gravações para a plataforma, com técnicas de aprendizagem ativa.
       tecnologias: Node.js, Socket.IO, SQL, MongoDB, Docker
 - empresa: Usabit Produtos Digitais
   periodo: 2019 - 2020
@@ -55,12 +57,12 @@
     - cargo: Líder Técnico
       periodo: Setembro 2020 - Dezembro 2020
       texto:
-        - Foco na análise do negócio e na arquitetura do que era desenvolvido.
+        - Liderei tecnicamente projetos de software customizado, da análise de negócio à arquitetura, incluindo o projeto do Tesouro Direto.
       tecnologias: C#, SignalR, TypeScript, Angular, Vue, Docker, Azure, GitHub Actions
     - cargo: Desenvolvedor .NET
       periodo: Dezembro 2019 - Setembro 2020
       texto:
-        - Back-end e front-end em projetos da área financeira e de comunicação em tempo real, incluindo microsserviços e micro frontends.
+        - Back-end e front-end em projetos da área financeira e de comunicação em tempo real, com microsserviços e micro frontends. Automatizei o build e o deploy dos projetos do time.
       tecnologias: C#, SignalR, TypeScript, Angular, Vue, Docker, Azure, GitHub Actions
 - empresa: Samplify Brasil
   periodo: 2018 - 2019
@@ -68,7 +70,7 @@
     - cargo: Desenvolvedor .NET Full Stack
       periodo: Junho 2018 - Dezembro 2019
       texto:
-        - Todas as etapas do desenvolvimento, do levantamento de requisitos ao deploy na nuvem.
+        - Todas as etapas do desenvolvimento, do levantamento de requisitos ao deploy na nuvem, com responsabilidade pela sustentação em produção.
       tecnologias: C#, JavaScript, Vue, Azure, Docker, Azure DevOps
 - empresa: Instituto Federal Sul-rio-grandense
   periodo: 2016 - 2018
@@ -76,5 +78,5 @@
     - cargo: Suporte Técnico
       periodo: Abril 2016 - Março 2018
       texto:
-        - Suporte a equipamentos, software e usuários internos, além de pequenos softwares desktop para facilitar o trabalho.
+        - Suporte a equipamentos, software e usuários internos, além de automações e pequenos softwares desktop para o trabalho do time.
       tecnologias: C#, Windows Forms

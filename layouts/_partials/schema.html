@@ -3,10 +3,12 @@
 {{- $pid := printf "%s#person" $home -}}
 {{- $creds := slice -}}
 {{- range hugo.Data.certificacoes -}}
-  {{- $creds = $creds | append (dict "@type" "EducationalOccupationalCredential" "name" .nome "url" .url) -}}
+  {{- $cred := dict "@type" "EducationalOccupationalCredential" "name" .nome -}}
+  {{- with .url }}{{ $cred = merge $cred (dict "url" .) }}{{ end -}}
+  {{- $creds = $creds | append $cred -}}
 {{- end -}}
 {{- $comunidades := slice -}}
-{{- range hugo.Data.comunidades -}}
+{{- range where hugo.Data.comunidades "canal" "!=" true -}}
   {{- $comunidades = $comunidades | append (dict "@type" "Organization" "name" .nome "url" .url) -}}
 {{- end -}}
 {{- $person := dict
@@ -24,7 +26,7 @@
   "address" (dict "@type" "PostalAddress" "addressLocality" "Pelotas" "addressRegion" "RS" "addressCountry" "BR")
   "worksFor" (dict "@type" "Organization" "name" "Akad Seguros")
   "alumniOf" (dict "@type" "EducationalOrganization" "name" "Instituto Federal Sul-rio-grandense")
-  "knowsAbout" (slice "Arquitetura de software" "Sistemas distribuídos" "Event-Driven Architecture" "Microsserviços" "Engenharia de plataforma" "Segurança de aplicações" "Amazon Web Services" "Microsoft Azure" "Kubernetes" ".NET")
+  "knowsAbout" (slice "Arquitetura de software" "Sistemas distribuídos" "Event-Driven Architecture" "Microsserviços" "Engenharia de plataforma" "Segurança de aplicações" "DevSecOps" "Amazon Web Services" "Microsoft Azure" "Kubernetes" "Terraform" ".NET")
   "hasCredential" $creds
   "award" "Microsoft MVP 2025-2026, Developer Technologies (.NET)"
   "affiliation" $comunidades
