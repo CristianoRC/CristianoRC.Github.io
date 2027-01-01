@@ -1,0 +1,11 @@
+<div class="cursos comunidades">
+  {{ range hugo.Data.comunidades }}
+  <article class="curso" id="{{ .id }}">
+    <p class="curso-onde">{{ .chamada }}</p>
+    <h3>{{ .nome }}</h3>
+    <p>{{ .texto }}</p>
+    {{ with .numeros }}<dl>{{ range . }}<div><dt>{{ .rotulo }}</dt><dd>{{ .valor }}</dd></div>{{ end }}</dl>{{ end }}
+    <p class="curso-acao"><a class="botao" href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .acao }}</a></p>
+  </article>
+  {{ end }}
+</div>

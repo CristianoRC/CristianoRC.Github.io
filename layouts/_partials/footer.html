@@ -22,9 +22,9 @@
       <h2>Site</h2>
       <ul>{{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ partial "externo.html" .URL | safeHTMLAttr }}>{{ .Name }}</a></li>{{ end }}</ul>
     </nav>
-    <nav aria-label="Cursos">
-      <h2>Cursos</h2>
-      <ul>{{ range hugo.Data.cursos }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a><span>{{ .onde }}</span></li>{{ end }}</ul>
+    <nav aria-label="Comunidade">
+      <h2>Comunidade</h2>
+      <ul>{{ range hugo.Data.comunidades }}<li><a href="{{ .url }}"{{ partial "externo.html" .url | safeHTMLAttr }}>{{ .nome }}</a><span>{{ .papel }}</span></li>{{ end }}</ul>
     </nav>
     <nav aria-label="Perfis">
       <h2>Perfis</h2>

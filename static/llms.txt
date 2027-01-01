@@ -13,6 +13,11 @@ Site oficial: https://www.cristianoprogramador.com/
 - [Cursos](https://www.cristianoprogramador.com/cursos/): cursos no Tech Leads Club e na Udemy
 - [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec e laboratório
 
+## Comunidade
+
+- Organizador do Craft Code Club, comunidade de System Design, algoritmos e engenharia de software: https://craftcodeclub.io/
+- Mentor no Tech Leads Club, comunidade com mais de 3.000 membros: https://www.techleads.club/
+
 ## Perfis
 
 - LinkedIn: https://www.linkedin.com/in/cristianorc/

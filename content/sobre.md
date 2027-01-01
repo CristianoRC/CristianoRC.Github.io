@@ -3,7 +3,7 @@ title: Sobre Cristiano Cunha
 seoTitle: Sobre Cristiano Raffi Cunha | Staff Software Engineer
 description: "Quem é Cristiano Raffi Cunha: Staff Software Engineer e Arquiteto de Software de Pelotas, RS, com mais de 10 anos de experiência em sistemas distribuídos."
 lead: Staff Software Engineer e Arquiteto de Software, com experiência em produto financeiro, plataforma e ensino.
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
 
 Sou Cristiano Raffi Cunha, mais conhecido como Cristiano Cunha. Moro em Pelotas, no Rio Grande do Sul, e trabalho com software há mais de 10 anos.
@@ -26,7 +26,7 @@ Entrei na Akad como Application Security Engineer e trouxe essa bagagem para o p
 
 ## Ensinar faz parte do trabalho
 
-Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos, no Tech Leads Club, e sobre Redis, na Udemy. Também já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
+Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
 
 Explicar bem uma decisão de arquitetura é o que faz um padrão ser adotado por vários times.
 

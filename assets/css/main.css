@@ -146,7 +146,7 @@ a:hover { text-decoration-thickness: 2px; }
 .curso dl div { display: flex; flex-direction: column-reverse; }
 .curso dt { font-size: .9rem; }
 .curso dd { font: 700 2rem/1.1 var(--titulos); }
-.curso-acao { margin-top: 1.75rem; }
+.curso-acao { margin-top: auto; padding-top: 1.75rem; }
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .cv { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 4rem; padding-block: clamp(3rem, 7vw, 5rem); }
 .empresa { padding-block: 1.75rem; border-top: 1px solid var(--linha); }

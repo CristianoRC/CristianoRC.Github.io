@@ -5,6 +5,10 @@
 {{- range hugo.Data.certificacoes -}}
   {{- $creds = $creds | append (dict "@type" "EducationalOccupationalCredential" "name" .nome "url" .url) -}}
 {{- end -}}
+{{- $comunidades := slice -}}
+{{- range hugo.Data.comunidades -}}
+  {{- $comunidades = $comunidades | append (dict "@type" "Organization" "name" .nome "url" .url) -}}
+{{- end -}}
 {{- $person := dict
   "@type" "Person"
   "@id" $pid
@@ -23,6 +27,7 @@
   "knowsAbout" (slice "Arquitetura de software" "Sistemas distribuídos" "Event-Driven Architecture" "Microsserviços" "Engenharia de plataforma" "Segurança de aplicações" "Microsoft Azure" "Kubernetes" ".NET")
   "hasCredential" $creds
   "award" "Microsoft MVP 2025-2026, Developer Technologies (.NET)"
+  "affiliation" $comunidades
   "sameAs" (slice $p.links.linkedin $p.links.github $p.links.youtube $p.links.slideshare $p.links.blog)
 -}}
 {{- $graph := slice
