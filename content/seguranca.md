@@ -1,8 +1,8 @@
 ---
 title: Segurança de aplicações
 seoTitle: Segurança de Aplicações (AppSec) | Cristiano Cunha
-description: "O trabalho de Cristiano Cunha com AppSec: arquitetura segura, autenticação e autorização, SAST no pipeline, revisão de código com LLMs e laboratórios abertos como crypto-shredding e banco de dados sem senha."
-lead: Para mim, segurança é parte da arquitetura. Ela funciona melhor quando o caminho seguro também é o mais fácil para quem desenvolve.
+description: "AppSec por Cristiano Cunha, que foi Application Security Engineer e hoje é Staff Software Engineer: cultura de segurança na engenharia, SAST no pipeline, revisão de pull requests com LLMs, autenticação e autorização, e laboratórios abertos com ataques reproduzidos em código."
+lead: Fui Application Security Engineer e hoje levo segurança para dentro da arquitetura, no papel de Staff. O caminho seguro tem de ser o mais fácil para quem desenvolve. Quando não é, o time contorna.
 layout: seguranca
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 ---
