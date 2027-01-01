@@ -1,0 +1,12 @@
+- id: curso-arquiteturas-event-driven
+  nome: Arquiteturas Event-Driven na Prática
+  texto: Os fundamentos de EDA (Event-Driven Architecture) para construir arquiteturas escaláveis. Do conceito à prática, com os padrões e as decisões essenciais de sistemas orientados a eventos.
+  fato: Publicado na comunidade Tech Leads Club, com quase 3.000 membros.
+  onde: Tech Leads Club
+  url: https://www.techleads.club/c/blog/lancamento-arquiteturas-event-driven-na-pratica-aprenda-os-fundamentos-de-eda-para-construir-arquiteturas-escalaveis
+- id: curso-redis-cache
+  nome: Redis e Estratégias de Cache Distribuído
+  texto: Curso completo e gratuito sobre Redis e cache distribuído, dos conceitos fundamentais aos padrões avançados.
+  fato: Mais de 1.900 alunos e avaliação média de 4,9 em 5.
+  onde: Udemy
+  url: https://www.udemy.com/course/redis-estrategias-cache-distribuido/

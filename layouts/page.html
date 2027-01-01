@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<div class="largura texto-foto">
+  <div class="texto">{{ .Content }}</div>
+  <img src="/img/cristiano-cunha.webp" srcset="/img/cristiano-cunha-480.webp 480w, /img/cristiano-cunha.webp 800w" sizes="(max-width: 820px) 100vw, 360px" width="800" height="767" alt="Cristiano Raffi Cunha em uma palestra">
+</div>
+{{ end }}

@@ -51,3 +51,8 @@ node_modules/
 
 # Rascunhos de currículo e material pessoal (não versionar)
 curriculo-privado/
+
+# Hugo
+/public/
+/resources/_gen/
+.hugo_build.lock

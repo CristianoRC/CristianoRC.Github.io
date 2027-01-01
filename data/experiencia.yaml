@@ -1,0 +1,79 @@
+- empresa: Akad Seguros
+  periodo: 2023 - Atual
+  cargos:
+    - cargo: Staff Software Engineer
+      periodo: Junho 2025 - Atual
+      texto:
+        - Papel técnico sênior e transversal, no time de Engenharia de Plataforma. Trabalho com infraestrutura, com a frente de AppSec e para que os times de produto possam focar no negócio.
+        - Defino padrões arquiteturais, promovo segurança desde a concepção e faço mentoria de engenheiros.
+      tecnologias: Arquitetura de software, AppSec, Kubernetes, Azure, Microsserviços
+    - cargo: Engenheiro de Software Sênior
+      periodo: Março 2025 - Junho 2025
+      texto:
+        - Atuei como enabler para outras equipes, acelerando o desenvolvimento e a entrega de projetos com arquiteturas escaláveis e seguras.
+      tecnologias: Arquitetura de software, Kubernetes, Azure, Microsserviços
+    - cargo: Application Security Engineer
+      periodo: Novembro 2023 - Março 2025
+      texto:
+        - Proteção dos sistemas do desenvolvimento à produção, com implementação de SAST, desenho de arquiteturas seguras e estratégias de segurança na cloud.
+        - Projetos de autenticação, autorização e correção de falhas de segurança.
+        - Criei projetos com LLMs para automatizar revisões de código em pull requests e análises de segurança.
+      tecnologias: LLM, SAST, DAST, Docker, C#, Azure, Microsserviços, CI/CD
+- empresa: Vórtx
+  periodo: "2023"
+  cargos:
+    - cargo: Senior Software Engineer
+      periodo: Junho 2023 - Novembro 2023
+      texto:
+        - Desenho da arquitetura, implementação e manutenção de serviços de autenticação, autorização, consultas formais, assembleias e geração de informes de rendimentos.
+      tecnologias: C#, Node.js, Docker, MongoDB, PostgreSQL, AWS, Lambda, SQS, SNS
+- empresa: SellersFi
+  periodo: 2021 - 2023
+  cargos:
+    - cargo: Desenvolvedor .NET Sênior
+      periodo: Outubro 2021 - Abril 2023
+      texto:
+        - No time de plataforma, responsável também por conta digital e cartão pré-pago empresarial, ajudei a desenhar e construir do zero os sistemas de transações, extratos e outros microsserviços do ecossistema.
+      tecnologias: .NET, Azure Functions, Azure Service Bus, Microsserviços, Event-Driven Architecture
+- empresa: Trybe
+  periodo: "2021"
+  cargos:
+    - cargo: Especialista
+      periodo: Julho 2021 - Outubro 2021
+      texto:
+        - Conduzi aulas ao vivo e ajudei na criação e na correção de conteúdos.
+      tecnologias: Node.js, Socket.IO, SQL, MongoDB, Docker
+    - cargo: Instrutor
+      periodo: Janeiro 2021 - Julho 2021
+      texto:
+        - Contato direto com as pessoas estudantes, gravação de conteúdos e técnicas de aprendizagem ativa.
+      tecnologias: Node.js, Socket.IO, SQL, MongoDB, Docker
+- empresa: Usabit Produtos Digitais
+  periodo: 2019 - 2020
+  cargos:
+    - cargo: Líder Técnico
+      periodo: Setembro 2020 - Dezembro 2020
+      texto:
+        - Foco na análise do negócio e na arquitetura do que era desenvolvido.
+      tecnologias: C#, SignalR, TypeScript, Angular, Vue, Docker, Azure, GitHub Actions
+    - cargo: Desenvolvedor .NET
+      periodo: Dezembro 2019 - Setembro 2020
+      texto:
+        - Back-end e front-end em projetos da área financeira e de comunicação em tempo real, incluindo microsserviços e micro frontends.
+      tecnologias: C#, SignalR, TypeScript, Angular, Vue, Docker, Azure, GitHub Actions
+- empresa: Samplify Brasil
+  periodo: 2018 - 2019
+  cargos:
+    - cargo: Desenvolvedor .NET Full Stack
+      periodo: Junho 2018 - Dezembro 2019
+      texto:
+        - Todas as etapas do desenvolvimento, do levantamento de requisitos ao deploy na nuvem.
+      tecnologias: C#, JavaScript, Vue, Azure, Docker, Azure DevOps
+- empresa: Instituto Federal Sul-rio-grandense
+  periodo: 2016 - 2018
+  cargos:
+    - cargo: Suporte Técnico
+      periodo: Abril 2016 - Março 2018
+      texto:
+        - Suporte a equipamentos, software e usuários internos, além de pequenos softwares desktop para facilitar o trabalho.
+      tecnologias: C#, Windows Forms

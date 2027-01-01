@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="cabecalho erro">
+  <div class="largura">
+    <h1>Página não encontrada</h1>
+    <pre><code>try
+{
+    Site.ShowPage(page);
+}
+catch (PageNotFoundException)
+{
+    Site.ShowPage("404.html"); // você está aqui
+}</code></pre>
+    <p class="botoes"><a class="botao" href="/">Ir para a página inicial</a></p>
+  </div>
+</section>
+{{ end }}

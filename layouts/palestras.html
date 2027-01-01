@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<section class="bloco">
+  <div class="largura">
+    <h2>Em destaque</h2>
+    <ul class="palestras">{{ range where hugo.Data.palestras "destaque" true }}{{ partial "palestra.html" . }}{{ end }}</ul>
+    <h2>Outras palestras</h2>
+    <ul class="palestras">{{ range where hugo.Data.palestras "destaque" "!=" true }}{{ partial "palestra.html" . }}{{ end }}</ul>
+  </div>
+</section>
+{{ end }}

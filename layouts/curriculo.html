@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<div class="largura cv">
+  <section>
+    <h2>Experiência</h2>
+    {{ range hugo.Data.experiencia }}
+    <article class="empresa">
+      <h3>{{ .empresa }}</h3>
+      {{ range .cargos }}
+      <div class="posicao">
+        <h4>{{ .cargo }}</h4>
+        <p class="periodo">{{ .periodo }}</p>
+        {{ range .texto }}<p>{{ . }}</p>{{ end }}
+        <p class="tec">{{ .tecnologias }}</p>
+      </div>
+      {{ end }}
+    </article>
+    {{ end }}
+  </section>
+  <aside>
+    <p class="nao-imprimir"><a class="botao" href="{{ site.Params.curriculoPdf }}">Baixar em PDF</a></p>
+    <h2>Contato</h2>
+    <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br><a href="{{ site.Params.links.linkedin }}">linkedin.com/in/cristianorc</a><br>Pelotas, RS</p>
+    <h2>Especialidades</h2>
+    <p>Segurança de aplicações (AppSec), arquitetura de software, sistemas distribuídos, C4 Model, testes automatizados, Azure, Docker, Kubernetes, .NET e C#, bancos SQL e NoSQL.</p>
+    <h2>Prêmio</h2>
+    <p>Microsoft MVP (Most Valuable Professional), por contribuições à comunidade técnica.</p>
+    <h2>Certificações</h2>
+    <ul>{{ range hugo.Data.certificacoes }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}</ul>
+    <h2>Cursos</h2>
+    <ul>{{ range hugo.Data.formacao }}<li>{{ if .url }}<a href="{{ .url }}">{{ .nome }}</a>{{ else }}{{ .nome }}{{ end }} – {{ .autor }}</li>{{ end }}</ul>
+  </aside>
+</div>
+{{ end }}

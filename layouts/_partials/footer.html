@@ -1,0 +1,18 @@
+{{- $p := site.Params -}}
+<footer class="rodape" id="contato">
+  <div class="largura rodape-grade">
+    <div>
+      <h2>Vamos conversar</h2>
+      <p>Posições de Staff ou Arquiteto, segurança de aplicações ou um convite para palestrar: me escreva.</p>
+      <p><a class="email" href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
+    </div>
+    <ul class="redes">
+      <li><a rel="me" href="{{ $p.links.linkedin }}">LinkedIn</a></li>
+      <li><a rel="me" href="{{ $p.links.github }}">GitHub</a></li>
+      <li><a rel="me" href="{{ $p.links.youtube }}">YouTube</a></li>
+      <li><a rel="me" href="{{ $p.links.slideshare }}">SlideShare</a></li>
+      <li><a rel="me" href="{{ $p.links.blog }}">Blog</a></li>
+    </ul>
+  </div>
+  <p class="largura assinatura">Cristiano Raffi Cunha, Pelotas, RS</p>
+</footer>

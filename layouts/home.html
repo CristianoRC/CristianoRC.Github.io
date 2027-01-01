@@ -1,0 +1,112 @@
+{{ define "main" }}
+{{- $p := site.Params -}}
+<section class="hero">
+  <div class="largura hero-grade">
+    <div class="hero-texto">
+      <h1>Cristiano <span>Raffi Cunha</span></h1>
+      <p class="cargo">Staff Software Engineer &amp; Arquiteto de Software</p>
+      <p class="lead">Há mais de 10 anos construo sistemas resilientes e escaláveis. Hoje faço isso com segurança no centro do desenho, em um time de Engenharia de Plataforma.</p>
+      <p class="botoes">
+        <a class="botao" href="mailto:{{ $p.email }}">Fale comigo</a>
+        <a class="botao vazado" href="/curriculo/">Ver currículo</a>
+      </p>
+    </div>
+    <img class="retrato" src="/img/cristiano-cunha.webp" srcset="/img/cristiano-cunha-480.webp 480w, /img/cristiano-cunha.webp 800w, /img/cristiano-cunha-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 48vw" width="800" height="767" alt="Cristiano Raffi Cunha falando ao microfone durante uma palestra" fetchpriority="high">
+  </div>
+</section>
+
+<section class="provas" aria-label="Destaques">
+  <dl class="largura">
+    <div><dt>Prêmio</dt><dd>Microsoft MVP</dd></div>
+    <div><dt>Certificações Microsoft</dt><dd>Segurança e Azure</dd></div>
+    <div><dt>Palestras</dt><dd>+30</dd></div>
+    <div><dt>Alunos nos cursos</dt><dd>+2.000</dd></div>
+  </dl>
+</section>
+
+<section class="bloco">
+  <div class="largura">
+    <h2>O que eu faço</h2>
+    <div class="frentes">
+      <article>
+        <h3>Segurança de aplicações</h3>
+        <p>Desenho seguro, autenticação e autorização, SAST e correção de falhas, da primeira linha de código até a produção.</p>
+        <p><a href="/seguranca/">Meu trabalho com AppSec</a></p>
+      </article>
+      <article>
+        <h3>Arquitetura de software</h3>
+        <p>Sistemas distribuídos, microsserviços e eventos. Padrões arquiteturais claros, documentados com C4 Model para que todos entendam.</p>
+        <p><a href="/cursos/">O que eu ensino sobre isso</a></p>
+      </article>
+      <article>
+        <h3>Engenharia de plataforma</h3>
+        <p>Infraestrutura com Azure e Kubernetes, para que os times de produto passem mais tempo no negócio e menos em operação.</p>
+        <p><a href="/curriculo/">Onde já fiz isso</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bloco alternado">
+  <div class="largura">
+    <h2>Trabalhos em destaque</h2>
+    <ol class="casos">
+      <li>
+        <p class="onde">Akad Seguros</p>
+        <div>
+          <h3>Revisão de código e segurança com LLMs</h3>
+          <p>Como Application Security Engineer, criei projetos que usam LLMs para automatizar revisões de pull requests e análises de segurança, ajudando a encontrar vulnerabilidades mais cedo.</p>
+        </div>
+      </li>
+      <li>
+        <p class="onde">SellersFi</p>
+        <div>
+          <h3>Transações e extratos construídos do zero</h3>
+          <p>No time de plataforma de uma empresa financeira, ajudei a desenhar e construir os sistemas de transações e extratos, com microsserviços e arquitetura orientada a eventos.</p>
+        </div>
+      </li>
+      <li>
+        <p class="onde">Vórtx</p>
+        <div>
+          <h3>Autenticação e autorização no mercado financeiro</h3>
+          <p>Participei do desenho, da implementação e da manutenção dos serviços que controlam quem acessa o quê, além de assembleias e consultas formais.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="mais"><a href="/curriculo/">Ver o currículo completo</a></p>
+  </div>
+</section>
+
+<section class="bloco escuro">
+  <div class="largura dividido">
+    <div>
+    <h2>Segurança que dá para testar</h2>
+    <p class="intro">Ataques e defesas que publiquei com código aberto, para qualquer pessoa desenvolvedora reproduzir e entender.</p>
+    <p><a class="botao vazado" href="/seguranca/">Ver todos os laboratórios</a></p>
+    </div>
+    {{ partial "laboratorio.html" (first 6 hugo.Data.laboratorio) }}
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="largura duas">
+    <div>
+      <h2>Projetos abertos</h2>
+      <ul class="projetos">
+        {{ range hugo.Data.projetos }}
+        <li>
+          <h3>{{ .nome }}</h3>
+          <p>{{ .texto }}</p>
+          <p><a href="{{ .url }}" aria-label="{{ .acao }}: {{ .nome }}">{{ .acao }}</a></p>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+    <div>
+      <h2>Artigos</h2>
+      {{ partial "artigos.html" hugo.Data.artigos }}
+      <p class="mais"><a href="{{ $p.links.blog }}">Ler o blog</a></p>
+    </div>
+  </div>
+</section>
+{{ end }}

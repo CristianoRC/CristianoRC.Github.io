@@ -1,0 +1,54 @@
+{{- $p := site.Params -}}
+{{- $home := site.Home.Permalink -}}
+{{- $pid := printf "%s#person" $home -}}
+{{- $creds := slice -}}
+{{- range hugo.Data.certificacoes -}}
+  {{- $creds = $creds | append (dict "@type" "EducationalOccupationalCredential" "name" .nome "url" .url) -}}
+{{- end -}}
+{{- $person := dict
+  "@type" "Person"
+  "@id" $pid
+  "name" $p.nome
+  "alternateName" (slice $p.nomeCurto "CristianoRC")
+  "givenName" "Cristiano"
+  "familyName" "Raffi Cunha"
+  "url" $home
+  "image" ("img/cristiano-cunha.jpg" | absURL)
+  "email" (printf "mailto:%s" $p.email)
+  "jobTitle" $p.cargo
+  "description" site.Home.Description
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Pelotas" "addressRegion" "RS" "addressCountry" "BR")
+  "worksFor" (dict "@type" "Organization" "name" "Akad Seguros")
+  "alumniOf" (dict "@type" "EducationalOrganization" "name" "Instituto Federal Sul-rio-grandense")
+  "award" "Microsoft MVP (Most Valuable Professional)"
+  "knowsAbout" (slice "Segurança de aplicações" "Application Security" "Arquitetura de software" "Engenharia de plataforma" "Sistemas distribuídos" "Event-Driven Architecture" "Microsserviços" "Microsoft Azure" "Kubernetes" ".NET")
+  "hasCredential" $creds
+  "sameAs" (slice $p.links.linkedin $p.links.github $p.links.youtube $p.links.slideshare $p.links.blog)
+-}}
+{{- $graph := slice
+  (dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" $p.nome "alternateName" $p.nomeCurto "inLanguage" "pt-BR" "publisher" (dict "@id" $pid))
+  $person
+-}}
+{{- $tipo := cond (eq .Path "/sobre") "ProfilePage" "WebPage" -}}
+{{- $pagina := dict
+  "@type" $tipo
+  "@id" (printf "%s#webpage" .Permalink)
+  "url" .Permalink
+  "name" (.Params.seoTitle | default .Title)
+  "description" .Description
+  "inLanguage" "pt-BR"
+  "isPartOf" (dict "@id" (printf "%s#website" $home))
+  "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+-}}
+{{- if eq $tipo "ProfilePage" -}}
+  {{- $pagina = merge $pagina (dict "mainEntity" (dict "@id" $pid)) -}}
+{{- else -}}
+  {{- $pagina = merge $pagina (dict "about" (dict "@id" $pid)) -}}
+{{- end -}}
+{{- $graph = $graph | append $pagina -}}
+{{- if not .IsHome -}}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" (slice
+    (dict "@type" "ListItem" "position" 1 "name" $p.nomeCurto "item" $home)
+    (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink))) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

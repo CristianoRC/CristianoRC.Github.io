@@ -1,0 +1,47 @@
+- id: palestra-seguranca-desenvolvedores
+  nome: Segurança para pessoas desenvolvedoras
+  destaque: true
+  texto: Os principais ataques, estratégias de proteção e boas práticas para quem escreve código, em uma série de dicas.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/seguranca-para-desenvolvedores
+  video: https://www.youtube.com/playlist?list=PLS3hxWuvG4I33IF60RoUZcAm_oSWQxhnK
+- id: palestra-c4-model-comunicacao
+  nome: "C4 Model: comunicação eficiente entre equipes multidisciplinares"
+  destaque: true
+  evento: TLC Deploy, Porto Alegre
+  texto: Como o C4 Model facilita a comunicação e a documentação de arquitetura entre times técnicos e não técnicos.
+  slides: https://www.slideshare.net/slideshow/tlc-c4-model-comunicacao-eficiente-entre-equipes-multidisciplinares/275954436
+- id: palestra-documentacao-c4-model
+  nome: Documentação profissional com C4 Model
+  evento: GDG DevFest 2023
+  texto: Documentação da arquitetura de software com C4 Model, incluindo Diagram as Code.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/documentao-profissional-com-c4-model-gdg-dev-fest-2023
+- id: palestra-boas-praticas
+  nome: Boas práticas na programação, muito além do código
+  destaque: true
+  evento: TcheLinux
+  texto: O que faz diferença além da parte técnica, incluindo comportamento e soft skills essenciais para desenvolvedores.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/boas-praticas-muito-alm-de-linhas-de-cdigo
+  video: https://youtu.be/i7t-F4i5ulI
+- id: palestra-sistemas-distribuidos
+  nome: Sistemas distribuídos
+  texto: Introdução com foco em sistemas web, com os conceitos fundamentais e as ferramentas essenciais.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/systemas-distribudos
+- id: palestra-cultura-testes
+  nome: Cultura de testes
+  texto: O impacto na equipe e na empresa, com pontos de atenção para quem está começando.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/cultura-de-testes
+- id: palestra-bancos-nosql
+  nome: Bancos de dados NoSQL
+  texto: Conceitos fundamentais e diferenças entre Redis, MongoDB, Cassandra, Neo4j e outras soluções.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/bancos-de-dados-nosql-253576216
+- id: palestra-csharp-linux
+  nome: Dá para trabalhar com C# no Linux?
+  evento: .NET Ceará
+  texto: As possibilidades do desenvolvimento .NET no Linux, com foco no ambiente e nas ferramentas.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/da-para-trabalhar-com-c-no-linux
+  video: https://www.youtube.com/watch?v=heZbcwchT_4&t=3680s
+- id: palestra-docker
+  nome: Docker para quem tem preguiça
+  texto: Conceitos fundamentais de Docker e demonstrações práticas ao final.
+  slides: https://www.slideshare.net/CristianoRaffiCunha/docker-para-quem-tem-preguica
+  video: https://youtu.be/n8Th7fGSiGY

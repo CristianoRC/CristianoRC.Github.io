@@ -1,0 +1,18 @@
+<header class="topo">
+  <div class="largura topo-linha">
+    <a class="marca" href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Cristiano Cunha</a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        {{ $atual := . }}
+        {{ range site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if $atual.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+    <button class="tema" type="button" aria-label="Alternar tema claro e escuro">
+      <svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.500 3 8.500 8.500 0 1 0 21 14.500Z"/></svg>
+      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.900 4.900 7 7M17 17l2.100 2.100M4.900 19.100 7 17M17 7l2.100-2.100"/></svg>
+    </button>
+  </div>
+</header>

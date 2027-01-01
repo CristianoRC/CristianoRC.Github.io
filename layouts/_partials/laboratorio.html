@@ -1,0 +1,9 @@
+<ul class="lab">
+  {{ range $item := . }}
+  <li>
+    <h3>{{ .nome }}</h3>
+    <p>{{ .texto }}</p>
+    <p class="acoes"><a href="{{ .repo }}" aria-label="Código: {{ .nome }}">Código</a>{{ with .video }}<a href="{{ . }}" aria-label="Vídeo: {{ $item.nome }}">Vídeo</a>{{ end }}</p>
+  </li>
+  {{ end }}
+</ul>

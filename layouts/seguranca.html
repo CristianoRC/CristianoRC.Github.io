@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{ partial "titulo.html" . }}
+<section class="bloco">
+  <div class="largura">
+    <h2>Como eu trabalho</h2>
+    <div class="frentes">
+      <article>
+        <h3>No desenho</h3>
+        <p>Segurança desde a concepção: autenticação, autorização e proteção de dados entram na arquitetura antes do código.</p>
+      </article>
+      <article>
+        <h3>No código</h3>
+        <p>SAST e DAST na esteira de CI/CD e revisões de pull request apoiadas por LLMs, para o problema aparecer cedo.</p>
+      </article>
+      <article>
+        <h3>Nas pessoas</h3>
+        <p>Mentoria, palestras e exemplos abertos. Quem entende o ataque escreve uma defesa melhor.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="bloco alternado">
+  <div class="largura">
+    <h2>Na prática</h2>
+    <p class="intro">Desde 2023 trabalho com AppSec na Akad Seguros, primeiro como Application Security Engineer e hoje como Staff Software Engineer em Engenharia de Plataforma. Antes disso, trabalhei com autenticação e autorização no mercado financeiro, na Vórtx.</p>
+    <p class="mais"><a href="/curriculo/">Ver a experiência completa</a></p>
+  </div>
+</section>
+<section class="bloco escuro">
+  <div class="largura">
+    <h2>Laboratórios abertos</h2>
+    <p class="intro">Código para reproduzir cada falha ou técnica, e vídeo explicando quando há um.</p>
+    {{ partial "laboratorio.html" hugo.Data.laboratorio }}
+  </div>
+</section>
+<section class="bloco">
+  <div class="largura duas">
+    <div>
+      <h2>Artigos</h2>
+      {{ partial "artigos.html" (where hugo.Data.artigos "seguranca" true) }}
+    </div>
+    <div>
+      <h2>Palestra e certificação</h2>
+      <ul class="artigos">
+        <li><a href="/palestras/#palestra-seguranca-desenvolvedores">Segurança para pessoas desenvolvedoras</a></li>
+        {{ with index hugo.Data.certificacoes 0 }}<li><a href="{{ .url }}">{{ .nome }}</a></li>{{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+{{ end }}
