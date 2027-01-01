@@ -33,8 +33,8 @@ enableRobotsTXT = true
   pageRef = '/seguranca'
   weight = 3
 [[menus.main]]
-  name = 'Palestras'
-  pageRef = '/palestras'
+  name = 'Conteúdos'
+  pageRef = '/conteudos'
   weight = 4
 [[menus.main]]
   name = 'Cursos'

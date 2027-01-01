@@ -9,6 +9,7 @@
 - nome: ReDoS
   texto: Uma expressão regular mal escrita que derruba o serviço, com teste de carga para provar e a correção ao lado.
   repo: https://github.com/CristianoRC/ReDos
+  video: https://www.youtube.com/watch?v=tkH3PwRX9xU
 - nome: NoSQL Injection
   texto: Injeção também existe fora do SQL. Exemplos com MongoDB e Redis, e o que muda na defesa.
   repo: https://github.com/CristianoRC/NoSql-Injection

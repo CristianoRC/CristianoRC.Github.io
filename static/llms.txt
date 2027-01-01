@@ -7,9 +7,9 @@ Site oficial: https://www.cristianoprogramador.com/
 ## Páginas
 
 - [Início](https://www.cristianoprogramador.com/): quem é Cristiano Cunha e o que faz
-- [Sobre](https://www.cristianoprogramador.com/sobre/): trajetória, palestras e comunidade
+- [Sobre](https://www.cristianoprogramador.com/sobre/): trajetória, ensino e comunidade
 - [Currículo](https://www.cristianoprogramador.com/curriculo/): experiência, certificações e reconhecimentos
-- [Palestras](https://www.cristianoprogramador.com/palestras/): mais de 30 palestras em eventos como TLC Deploy, GDG DevFest e TcheLinux
+- [Conteúdos](https://www.cristianoprogramador.com/conteudos/): palestras (mais de 30, em eventos como TLC Deploy, GDG DevFest e TcheLinux), vídeos do YouTube e artigos
 - [Cursos](https://www.cristianoprogramador.com/cursos/): cursos no Tech Leads Club e na Udemy
 - [Segurança](https://www.cristianoprogramador.com/seguranca/): trabalho em AppSec (SAST, autenticação e autorização, revisão de código com LLMs) e laboratórios abertos
 

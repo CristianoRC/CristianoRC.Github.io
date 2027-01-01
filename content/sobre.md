@@ -30,4 +30,4 @@ Gosto de dar aula, e isso se mistura com o papel de Staff: explicar bem uma deci
 
 Organizo o [Craft Code Club](https://craftcodeclub.io/), comunidade de System Design, algoritmos e engenharia de software, e sou mentor no [Tech Leads Club](https://www.techleads.club/), comunidade com mais de 3.000 membros. Gravo vídeos no [meu canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha), com palestras, a série Segurança para pessoas desenvolvedoras e laboratórios explicados. Fui instrutor na Trybe, criei cursos sobre arquitetura orientada a eventos e sobre Redis, e já dei mais de 30 palestras. Esse trabalho com a comunidade .NET rendeu o reconhecimento como Microsoft MVP no ciclo 2025 a 2026.
 
-[Veja as palestras](/palestras/), [o canal no YouTube](https://www.youtube.com/@CristianoRaffiCunha) ou [conheça os cursos](/cursos/)
+[Veja palestras, vídeos e artigos](/conteudos/) ou [conheça os cursos](/cursos/)

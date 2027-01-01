@@ -136,6 +136,13 @@ a:hover { text-decoration-thickness: 2px; }
 .texto ul { padding-left: 1.25rem; list-style: disc; }
 .texto li + li { margin-top: .5rem; }
 .texto h2 { margin: 3rem 0 0; font-size: 2.25rem; }
+.videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2.5rem 2rem; }
+.videos a { display: block; color: inherit; text-decoration: none; }
+.videos img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--marinho); }
+.videos .onde { margin-top: .75rem; font-size: .9rem; }
+.videos h3 { margin: .25rem 0 0; font-size: 1.4rem; }
+.videos a:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
+.videos + .mais { margin-top: 3rem; }
 .palestras { margin-bottom: 4rem; }
 .palestras:last-child { margin-bottom: 0; }
 .palestras li { display: grid; grid-template-columns: minmax(0, 44em) auto; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.5rem; border-top: 1px solid var(--linha); }

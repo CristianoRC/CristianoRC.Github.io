@@ -16,7 +16,7 @@ hugo server
 
 | O quê | Onde |
 | --- | --- |
-| Experiências, palestras, cursos, artigos, laboratórios | `data/*.yaml` |
+| Experiências, palestras, vídeos, cursos, artigos, laboratórios | `data/*.yaml` |
 | Textos, títulos e descrições de cada página | `content/*.md` |
 | Página inicial | `layouts/home.html` |
 | Dados estruturados (Schema.org) | `layouts/_partials/schema.html` |
