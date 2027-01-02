@@ -4,12 +4,12 @@
     - cargo: Staff Software Engineer
       periodo: Junho 2025 - Atual
       texto:
-        - No time de Engenharia de Plataforma, construo o golden path, a observabilidade e as práticas de FinOps que sustentam os times de produto. Antes disso, no mesmo cargo, criei a estratégia de tecnologia e os padrões arquiteturais adotados pela engenharia.
-        - Padronizei a base da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, entregando aos times um caminho pronto para criar serviços e colocá-los em produção com segurança.
-        - Estabeleci métricas, monitoramento e práticas de FinOps na plataforma, dando a engenharia e liderança visibilidade da saúde dos serviços e do custo de cloud.
-        - Atuo de forma transversal com as lideranças técnicas, avaliando trade-offs entre negócio, engenharia e operação, reduzindo riscos técnicos e fazendo mentoria de engenheiros.
+        - No time de Engenharia de Plataforma, construo o golden path, a observabilidade e as práticas de FinOps que sustentam os times de produto, tratando a plataforma como produto interno. Antes disso, no mesmo cargo, criei a estratégia de tecnologia e os padrões arquiteturais adotados pela engenharia.
+        - Padronizei a base da nova estrutura da empresa em AWS, Kubernetes, infraestrutura como código e CI/CD, entregando aos times um caminho pronto para criar serviços e colocá-los em produção com segurança, sem reinventar o setup a cada projeto.
+        - Estabeleci métricas, monitoramento e práticas de FinOps na plataforma, dando a engenharia e liderança visibilidade da saúde dos serviços e do custo de cloud para decidir com dados em vez de percepção.
+        - Atuo de forma transversal com as lideranças técnicas, avaliando trade-offs entre negócio, engenharia e operação, reduzindo riscos técnicos, trazendo segurança desde a concepção e fazendo mentoria de engenheiros.
         - Uso IA e LLMs em todo o ciclo de desenvolvimento, do desenho ao código, com revisão, testes e os mesmos padrões de qualidade de qualquer outro código, e levo LLMs para as pipelines em revisão de pull requests e análise de segurança.
-      tecnologias: AWS, Azure, Kubernetes, Terraform, Observabilidade, FinOps, .NET e C#, Microsserviços, DevSecOps, CI/CD, IA e LLMs
+      tecnologias: AWS, Azure, Kubernetes, Terraform, Go, Kong, Cloudflare, Observabilidade, FinOps, .NET e C#, Microsserviços, DevSecOps, CI/CD, IA e LLMs
     - cargo: Engenheiro de Software Sênior
       periodo: Março 2025 - Junho 2025
       texto:
